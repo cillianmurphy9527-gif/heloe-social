@@ -1,0 +1,1046 @@
+{
+ "date": "2026-12-05",
+ "collected_at": "2026-12-05T12:46:37.641028+00:00",
+ "counts": {
+  "hackernews": 44,
+  "google_news": 50
+ },
+ "hackernews": [
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50762585",
+   "points": 923,
+   "comments": 630,
+   "age_hours": 20.8,
+   "heat": 179.1
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50768834",
+   "points": 657,
+   "comments": 320,
+   "age_hours": 12.2,
+   "heat": 155.0
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50772169",
+   "points": 229,
+   "comments": 96,
+   "age_hours": 2.1,
+   "heat": 136.72
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "discussion_url": "https://news.ycombinator.com/item?id=50770970",
+   "points": 352,
+   "comments": 133,
+   "age_hours": 6.0,
+   "heat": 116.64
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Into which trinitarian heresy hath ye fallen?",
+   "url": "https://blesswrong.com",
+   "discussion_url": "https://news.ycombinator.com/item?id=50764235",
+   "points": 512,
+   "comments": 366,
+   "age_hours": 19.0,
+   "heat": 109.06
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "discussion_url": "https://news.ycombinator.com/item?id=50754860",
+   "points": 853,
+   "comments": 471,
+   "age_hours": 35.8,
+   "heat": 98.09
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50759957",
+   "points": 689,
+   "comments": 276,
+   "age_hours": 24.1,
+   "heat": 91.16
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50757517",
+   "points": 607,
+   "comments": 407,
+   "age_hours": 29.4,
+   "heat": 90.25
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "url": "https://cleanyour.tv",
+   "discussion_url": "https://news.ycombinator.com/item?id=50762368",
+   "points": 546,
+   "comments": 182,
+   "age_hours": 21.0,
+   "heat": 73.98
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Claude still falls for old jailbreak exploits",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "discussion_url": "https://news.ycombinator.com/item?id=50764475",
+   "points": 373,
+   "comments": 221,
+   "age_hours": 18.7,
+   "heat": 72.11
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "discussion_url": "https://news.ycombinator.com/item?id=50769342",
+   "points": 215,
+   "comments": 136,
+   "age_hours": 10.8,
+   "heat": 63.19
+  },
+  {
+   "source": "hackernews",
+   "query": "B2B",
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "discussion_url": "https://news.ycombinator.com/item?id=50756365",
+   "points": 364,
+   "comments": 337,
+   "age_hours": 32.5,
+   "heat": 61.03
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "California to require businesses to provide customers with human support",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "discussion_url": "https://news.ycombinator.com/item?id=50771319",
+   "points": 143,
+   "comments": 56,
+   "age_hours": 4.8,
+   "heat": 55.27
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "discussion_url": "https://news.ycombinator.com/item?id=50767789",
+   "points": 290,
+   "comments": 109,
+   "age_hours": 14.3,
+   "heat": 54.47
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "discussion_url": "https://news.ycombinator.com/item?id=50762625",
+   "points": 322,
+   "comments": 138,
+   "age_hours": 20.7,
+   "heat": 49.15
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Our next chapter: Thunderbird Technologies Corporation",
+   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50764602",
+   "points": 229,
+   "comments": 153,
+   "age_hours": 18.6,
+   "heat": 47.63
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50772179",
+   "points": 77,
+   "comments": 33,
+   "age_hours": 2.1,
+   "heat": 46.64
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "discussion_url": "https://news.ycombinator.com/item?id=50769052",
+   "points": 164,
+   "comments": 102,
+   "age_hours": 11.7,
+   "heat": 45.26
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "An OS with no threads: The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50758542",
+   "points": 342,
+   "comments": 151,
+   "age_hours": 27.2,
+   "heat": 43.3
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "What broke when I enabled PQC for Git and SSH",
+   "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+   "discussion_url": "https://news.ycombinator.com/item?id=50770294",
+   "points": 143,
+   "comments": 54,
+   "age_hours": 8.2,
+   "heat": 39.17
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "The spectrum between coding and vibe coding",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "discussion_url": "https://news.ycombinator.com/item?id=50763084",
+   "points": 216,
+   "comments": 121,
+   "age_hours": 20.2,
+   "heat": 38.33
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+   "url": "https://bspicesim.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50770393",
+   "points": 146,
+   "comments": 39,
+   "age_hours": 7.9,
+   "heat": 35.8
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+   "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50764364",
+   "points": 257,
+   "comments": 74,
+   "age_hours": 18.8,
+   "heat": 35.67
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "How I almost found the eMudhra d=4 Private Key",
+   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50758376",
+   "points": 360,
+   "comments": 76,
+   "age_hours": 27.5,
+   "heat": 34.13
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Tinybrowser: A browser running directly in the browser",
+   "url": "https://tinybrowser.ericc.ch/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50769304",
+   "points": 138,
+   "comments": 50,
+   "age_hours": 11.0,
+   "heat": 30.64
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50767519",
+   "points": 208,
+   "comments": 40,
+   "age_hours": 14.8,
+   "heat": 30.21
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "NSA, NIST, and post-quantum cryptography",
+   "url": "https://blog.cr.yp.to/20220805-nsa.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50770896",
+   "points": 122,
+   "comments": 17,
+   "age_hours": 6.3,
+   "heat": 28.74
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Where does the Fourier transform come from?",
+   "url": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50762626",
+   "points": 57,
+   "comments": 42,
+   "age_hours": 20.7,
+   "heat": 11.59
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "BTC crashes under $42k as $1.9B is liquidated from the market in 30 mins",
+   "url": "https://twitter.com/WatcherGuru/status/2128990513831494106",
+   "discussion_url": "https://news.ycombinator.com/item?id=50768261",
+   "points": 59,
+   "comments": 21,
+   "age_hours": 13.4,
+   "heat": 11.31
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50765013",
+   "points": 52,
+   "comments": 31,
+   "age_hours": 18.0,
+   "heat": 10.36
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "url": "https://offlaneai.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50766754",
+   "points": 34,
+   "comments": 17,
+   "age_hours": 15.8,
+   "heat": 6.79
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Pipedream Cybersecurity Incident",
+   "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+   "discussion_url": "https://news.ycombinator.com/item?id=50770684",
+   "points": 31,
+   "comments": 4,
+   "age_hours": 7.0,
+   "heat": 6.7
+  },
+  {
+   "source": "hackernews",
+   "query": "SaaS",
+   "title": "Cannabis smoking probably causes cancer, WHO research agency says",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-research-agency-says-cannabis-smoking-probably-causes-cancer-2026-12-04/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50769777",
+   "points": 22,
+   "comments": 9,
+   "age_hours": 9.7,
+   "heat": 5.58
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "OpenAI Discloses P=BQP to Intelligence Community",
+   "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
+   "discussion_url": "https://news.ycombinator.com/item?id=50766072",
+   "points": 33,
+   "comments": 9,
+   "age_hours": 16.7,
+   "heat": 4.9
+  },
+  {
+   "source": "hackernews",
+   "query": "B2B",
+   "title": "AI may not be a bubble. But the way we're financing it might be",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50766296",
+   "points": 28,
+   "comments": 8,
+   "age_hours": 16.4,
+   "heat": 4.28
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Show HN: Plastic disk force chain simulator",
+   "url": "https://forcechains.jkool.dev/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50765469",
+   "points": 26,
+   "comments": 9,
+   "age_hours": 17.5,
+   "heat": 4.08
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Show HN: My little VHS digitization project that turned into a family archive",
+   "url": "https://tapesplit.org",
+   "discussion_url": "https://news.ycombinator.com/item?id=50763534",
+   "points": 25,
+   "comments": 11,
+   "age_hours": 19.8,
+   "heat": 4.0
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+   "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+   "discussion_url": "https://news.ycombinator.com/item?id=50764421",
+   "points": 33,
+   "comments": 6,
+   "age_hours": 18.8,
+   "heat": 3.97
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Cloudflare CEO liked a post referencing the P=BQP claim",
+   "url": "https://twitter.com/yuvadm/status/2128951990319210705",
+   "discussion_url": "https://news.ycombinator.com/item?id=50766799",
+   "points": 24,
+   "comments": 6,
+   "age_hours": 15.7,
+   "heat": 3.61
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+   "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=50770557",
+   "points": 17,
+   "comments": 0,
+   "age_hours": 7.5,
+   "heat": 2.81
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Earlier this year my 15 year old Google account was also disabled",
+   "url": "https://twitter.com/zmh/status/2127237396366328061",
+   "discussion_url": "https://news.ycombinator.com/item?id=50756998",
+   "points": 23,
+   "comments": 10,
+   "age_hours": 30.7,
+   "heat": 2.64
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Is Elliptic Curve Crypto Broken?",
+   "url": "https://neilmadden.blog/2026/12/04/is-elliptic-curve-crypto-broken/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50767719",
+   "points": 22,
+   "comments": 1,
+   "age_hours": 14.4,
+   "heat": 2.56
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "discussion_url": "https://news.ycombinator.com/item?id=50755200",
+   "points": 31,
+   "comments": 5,
+   "age_hours": 35.2,
+   "heat": 2.27
+  },
+  {
+   "source": "hackernews",
+   "query": "B2B",
+   "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+   "url": "https://www.bbc.com/news/articles/c8zx9325q13eo",
+   "discussion_url": "https://news.ycombinator.com/item?id=50758594",
+   "points": 23,
+   "comments": 3,
+   "age_hours": 27.1,
+   "heat": 1.96
+  }
+ ],
+ "google_news": [
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "How to Set Up SPF, DKIM and DMARC for a Startup Before Cold Emails Hit Spam - Startup Fortune",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZUduMHZlek1DakZ5NXMtUmlOM21PMGJLSW9WaHFXb0EyejRwb0xTUFhsRExINDlhYVp6OHh1UVR5LXlhZTNnNFVEXy1TMWdwZ1V0QndvTUF1c1pMeGZOY01JYjJhaTRnVmRmLWlnSk1sOWNoSkxJRnQ5VmM0X21RbTNsTmZ5YXZZN2RQamMyV3FZUVJadGs5Vm5TdGN1RFhaUWlFQg?oc=5",
+   "publisher": "Startup Fortune",
+   "published": "Fri, 04 Dec 2026 21:16:02 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "How To Actually Get Hired In Fashion, According to HR - Steady",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXVMRjRpVWc1aUZxWHljYnB2bUROVmpnVU5fX2hXT3UzaFhQWGFqdGFaZUJBRmZaVG44RUVkSlpVcy1GTVNXTmdjVWswRGxFWE1McnJPdjFVODJ0QVcteGQ0cTVmQkRzdUxIRDFFRXk5REVaTkxHblpPVU9wNWgySFpycUJJc0lD?oc=5",
+   "publisher": "Steady",
+   "published": "Fri, 04 Dec 2026 19:08:42 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "Experts Said Bluetooth Couldn’t Reach Orbit. Hubble Built a $1.6B Company To Prove Them Wrong. - finance.biggo.com",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CSHhoSVNGLXRhNVNlOWdXWERUVm05bnNZbjk4eWdGeDV2dl95V3dJWi16RkNKNVozU00wb2RseDdwdDZkOUQ4cXpON3FiV3lPNlJRRldUV1FhYjJCbWNz?oc=5",
+   "publisher": "finance.biggo.com",
+   "published": "Fri, 04 Dec 2026 15:31:13 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "‘Not A Single Cold Email’: Bengaluru Man's Viral Post On Landing ₹35 LPA Job After Layoff - News18",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUpWNHRZUTk2c2thZ3I4dUlEaFJRX29SOFBQdXlmNWtpNHJFb0V0aU1KaEdrWUNlRkthaGxidEFXbmFsM0NTSTlqTGliSkRYWmVoZnFuaTd5NzZDZC1MdXRzdXVCTnRBVHVCVzBBQW5JYnktTk02MlZKQmlsUjhRZzRfZWhnTDJHTG9JVkFtb1NsMUVadXdKR0lybGdWVUVFX1VKeUQ5RmNEUTBJSU01bHBEckF5RHBaNHRXck5XbDVsTHNtdWc1QktKNTbSAdIBQVVfeXFMTUxhcFVZSG15WVlCZmNCSzNKQldabWdkV3Bic3BySVpvc092cjJyUDBCb3BNNUV1RndUM051akpHTnB3ODVFMjRaQ1ZOTlByZWVUaVdsZWtCVUZfdnk2T2JEWEVhYnE3OGpuZEE3WW4tOHgyeEpvMU9qUE5NdEVXYWdIMUZZckE4SWpIOXZPX21lcFV4bVhNSlRic2RTclhycEg5RzFIRi0tU1p6YkhINlpacnlyU2JkMlhCSFF1Tm5ZVjA4c0NjWDE2WTRWZXB4dkhB?oc=5",
+   "publisher": "News18",
+   "published": "Sat, 05 Dec 2026 12:30:26 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "Miami FMLA Attorney Jason D. Berkowitz Explains What Employees - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTXZJRGxqbTd3NXlOZTZlVm1CTzdfTXhSWG5WSzN4cnYyWkdxOEY5VHNPRE04NmtuRTNaUkNoNnlOTVZXYVBWS3I0V3E1UUkzYU1VU0RueC02V0Z1TXBCNnBlWFI2V3BhRnBaUmc0aHgyelV4cmh1NWs3MFg5d01JY182amlpYVhVODE5OWVkTXdvNkR1Q1hkeXdkeVhuQQ?oc=5",
+   "publisher": "openPR.com",
+   "published": "Sat, 05 Dec 2026 00:22:03 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "A New Category of Carry Arrives in the U.S. as Japanese Workshop - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYzFiM3MxSmFXNzZ5RHRpclJkZTY4WGVzMXdoTjlaaGwwWU5Ld2cyd2VVVDNTR0ZPckJYOHMwa3Y5Nm5zeHhfUVNDS0dlTXduME9HNU9LSnNEMkx4LS1LMklWMjJRY09FQlIzTTN3NzcxRnJvb1FpNWZvbzJZd1F0ZTZLNW02NlFRcVBrWG5vWE9BSVJ5VlpicmM5UWJBbXA4?oc=5",
+   "publisher": "openPR.com",
+   "published": "Sat, 05 Dec 2026 00:30:04 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "India Slams Pakistan For Blaming ‘Indian Proxies’ For Balochistan Mine Attack: ‘Failing To Get Own House In - News18",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNHhOLTBOeVFQMXZMOEotQzViZ3ptcEtiVk5xbkZDS2VEQ1JZd1JiR0lfN1dibmRoOEctRk84MEFCRjk2NHJmcjNrcWd2T2tSWVozcFQtb0x5SHNWNWpvYlRjaUdNT25lUFM2SjNkQU1SUDdJTHdEMXRVQnpyc3V0QkhuMnBseXZXSEQyOFEzLWpZWlFGVFVtdjlQSnlrWkVEdV96TWJEQi1UY3lNSTYydllHQ0R1QjlEX3lYNFZ1NlFUWkdnTGNITHMyTjlfVVNHcmI4eGdZWTZBNjJDamFNSWdwZDhsRmVPVl9DTNIB7AFBVV95cUxQNHhOLTBOeVFQMXZMOEotQzViZ3ptcEtiVk5xbkZDS2VEQ1JZd1JiR0lfN1dibmRoOEctRk84MEFCRjk2NHJmcjNrcWd2T2tSWVozcFQtb0x5SHNWNWpvYlRjaUdNT25lUFM2SjNkQU1SUDdJTHdEMXRVQnpyc3V0QkhuMnBseXZXSEQyOFEzLWpZWlFGVFVtdjlQSnlrWkVEdV96TWJEQi1UY3lNSTYydllHQ0R1QjlEX3lYNFZ1NlFUWkdnTGNITHMyTjlfVVNHcmI4eGdZWTZBNjJDamFNSWdwZDhsRmVPVl9DTA?oc=5",
+   "publisher": "News18",
+   "published": "Sat, 05 Dec 2026 12:36:03 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "Lumina Introduces Handcrafted Orgonite and Sacred Geometry Jewelry Collection for Intentional Living - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1FTLTRPeTRleXFsdGw5YVllN3pqNDk0RlB0QVF6ZGhxaVoxazJTRmw3V2VJR2NSV3pqUHBjUjVXZmNoZXJmdXR5dy1XTFdnU1ZIWld1ZC1mcjdPR3JKTFpNUFRqc3dxX1c1N2NHR2IxdlNBZ09vVHNVVkw1TFdXSDRBNHVZZ2tURlZKZzdrMzh0dlZ2WVhsVXp3?oc=5",
+   "publisher": "openPR.com",
+   "published": "Sat, 05 Dec 2026 00:34:05 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "AAP Wins All Three Punjab Local Body Polls, Sweeps Patiala, Dharamkot And Baghapurana - News18",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMTV0eWxLa2F0N29nZmpLN3VxUk9DdWIzeHA0S3liNVlUWklkYy1VR1RseGlKYm1CSnBfV0Q3NTRPSW56eGRRTGZWREFxRmhPWHFkTDhWMGNqa2FFOHVnR0MtZUpWdVFMbTZRT0E0cUNRTXoyS3F3bThzT3JlQ2JhLU1HVlJMNVNSUmJVNUpRRm5udW5XaVJxVXBOQmZhS1M2NEdIcUhkV1RhM1hZdkZGSmp2cGV4Q0JQYzgzc3J6T3YwRGRoVVNEaGVn0gHKAUFVX3lxTE0xNXR5bEtrYXQ3b2dmaks3dXFST0N1YjN4cDRLeWI1WVRaSWRjLVVHVGx4aUpibUJKcF9XRDc1NE9Jbnp4ZFFMZlZEQXFGaE9YcWRMOFYwY2prYUU4dWdHQy1lSlZ1UUxtNlFPQTRxQ1FNejJLcXdtOHNPcmVDYmEtTUdWUkw1U1JSYlU1SlFGbm51bldpUnFVcE5CZmFLUzY0R0hxSGRXVGEzWFl2RkZKanZwZXhDQlBjODNzcnpPdjBEZGhVU0RoZWc?oc=5",
+   "publisher": "News18",
+   "published": "Sat, 05 Dec 2026 12:35:24 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales prospecting"
+   ],
+   "title": "Fatburger's Ex-Owner Is Taking a $10K AI Startup Public at $500M - Entrepreneur",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORWd5Zzd6MzJXdlNpUUlTREVrRkJUakx2Zk9PXzhHZzB4dkl2SDRkeDlxT3VVOU0zR243WGtPZ05BVjdYS0JJM3ljMEhxYkZJc3BUM0IyR21henlTcFdDSTZTZklCNlVFbC1LalpodkR4b1JaNlNOR0FOa0RaTUVIVnFLZDBsSV9vTkdkckVSb2JNOS02dHlNSTBHblJNbVRmT0JZUVlyRkdfbW52ZUVEekk5WHV5SzB3aXpj?oc=5",
+   "publisher": "Entrepreneur",
+   "published": "Fri, 04 Dec 2026 14:25:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales prospecting"
+   ],
+   "title": "FrenchFry seeks $500 million listing as report puts AI unit’s sales just over $10,000 - Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb1RxM09mNEhwbXRoWlhOaVFqZ01DdlZIcjhrNmo2enRSZl9Id0d0ZUVOMC1nZzNHWWZDVnZCcFVSUE9USDNfWERaenB6T1YySjZQSkRuRE9QN1N3Rm5lbGhGNEZMZmthdFNNZUFJMDl5Zld1U1BONENZREhDbkVsTG9Nd0tlSTFyemZCXzl2bVpjN0RpMmhfbkRrQ2lsc2RLdUZjanFRZXRwekJkV21LQWJzaklYRXpC?oc=5",
+   "publisher": "Superpower Daily",
+   "published": "Fri, 04 Dec 2026 16:33:52 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales prospecting"
+   ],
+   "title": "FrenchFry AI Agrees to Merge With Tavia SPAC - Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdmlKQkFHeU93M2prZWloc2pZaTJOZk9mMXlURkhwcEN5RG42cjJTUXBaS0xHb2IyS1NkMEpBOU5Pem1OeW15V3dTUnJrNDRmMHluZFlKeVBjUzdacGZQa01RS3FJN2pIeG5oMXBKV2FldHJJWXdrdWhPaGRvcG1CT0MzSl9sVmdXWWpLSA?oc=5",
+   "publisher": "Wisevoter",
+   "published": "Fri, 04 Dec 2026 15:06:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Porsche sets the course for the next phase of development in Sales and Marketing - Porsche Newsroom",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0NnYzQ4dlBlWDZJODBibEZRVm80RkFBZHdUYTUwMEdTQWhmYVRfcFBJa1JHV3I5c3pTbkNmWDJSWVZMellOcGhjSmRKQURWNmluZkYwN25La0JyQ3RIR2ljZWRRcHhVYWhyQV9UNmpSNGY2VlJFR1ZibFV3Y3pVZEtWRE90S2FEbk5KNFVMX1QtMHRPVGNWMXktRlZVcGc?oc=5",
+   "publisher": "Porsche Newsroom",
+   "published": "Fri, 04 Dec 2026 13:57:30 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Best Entry-Level Careers in 2026: 12 High-Demand Fields for Recent Graduates - College Recruiter",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcG9BRWVWaG1UOXB0STFoWFBSUGt5MjZWVUxYQUhCTGFpOXV5aEhsRUhwZFI4TDVfaHdSWEZxekRnRnZGa2JvclVzNUtjZjNrMnlxWDNsODdOSm5HeEpWSVlSLS03QU9ReUVsTVgwek93TEliQ0NwOWx4VHBiUkpOdklibUp0elBqOUFhTnVhN04tY2VEOGpoVnJYdlZjNkFwWEZDM2N6OHE5ZVZwbmZXVTl0cWx2VDNvdHo1TUY5YzZKZw?oc=5",
+   "publisher": "College Recruiter",
+   "published": "Sat, 05 Dec 2026 12:05:13 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Rox Benchmark Finds AI Agents Complete Fewer Than One-Third of Sales Tasks - MarTech Cube",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcDFYSTg2dE5ZdHMtdDJ6a0JjdDBFbmVHQndKLWRfRHNNeEVZN2xBTXVMeXFueFJ5R1Z1RXZ4bHVYUUhVU21aQzFBVjA2dU9MYVJHdUpiNTNuaWNGaE9KNFRPZ2VnTXBKR2s4dXE2N1d6aWxPWGhnRXFCN1VIYkJuUlhjV0ZMazVyUTBmZW1SS0ZIVmRnOWhJRWxMcnBZd1lCTFQ1Mkx3?oc=5",
+   "publisher": "MarTech Cube",
+   "published": "Fri, 04 Dec 2026 13:17:21 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Texas Property Owners Won Against Their City After About 170 Properties Were Told Past Releases Were ‘Issued in Error.’ The City Owes $48,904.35 in Fees - AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1hDUHhCVDhpTXZLR04zaE56X0YwVnZTaWJaZ3JiTDBqV1pIM1hxbHFsaHUxaWdobWp4NmVpWGdWbW4teEx2V3lfVUxLMWxWLTJjdzFFMGF5WTBsY3RnVW5EdkhPNU05UW5pS2I2dUpEYkUtcGZNbC1UZGNFWDhjV0RvTQ?oc=5",
+   "publisher": "AOL.com",
+   "published": "Fri, 04 Dec 2026 16:45:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Atiku’s $10 Billion Promise: Where is the Money, Where is the Plan? - The News",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdmVTeGVNcDVtRUtxN2pvTl9uV3drUHM3QWRFRWh3WEh0NEZ4ZHhnUnF0cXVRUXVQT3k2Q1V6RE9xQmY3YnVBRTlqaFFPTVhITkdhV1loNURReFBIdDlPRE1QUTVsaXRrTjExNTZPc1lsNUthMkpzZ1FlQVhTRWNxVlowRms0RXlsc09rWDJpYy1aRGtlb2FadXpXX3ZfR0laeW1ySXVDUQ?oc=5",
+   "publisher": "The News",
+   "published": "Sat, 05 Dec 2026 11:03:54 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Bombay High Court Allows State Appeals in Land Acquisition Compensation Cases, Remands for Fresh Determination of Market Value. Reference Court erred in relying on exemplar sale instances without considering development potential and proximity to a - Lawtext",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hY0U2N19kT1RJa2p4ektKVmNFTjhPQ3BCMk5aWFoxb2hTZmU5NUN2MjJNb2daeWVDWjVDdUZYSDZWQzlEdU1qNmF5OHk5d0JOaFFIYzlWY0FIcjAxbWVjTVc0QVFBUQ?oc=5",
+   "publisher": "Lawtext",
+   "published": "Sat, 05 Dec 2026 07:22:39 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "email deliverability"
+   ],
+   "title": "Folderly Highlights Email Deliverability Solutions for Businesses Managing Outbound Communication - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVEI1UHBpRkVqYlpITWR4dmlxelIwRjY1VVdhamVZRnJZaENtWUlMcEN5ZVRhUHRScXE1Qm5sV0VqZzlDcm05ZjVKdW1SRzlHRkxDVlg3R3I5dVF5QXRNb1N5X3l4alA5aFRtU1NzbnBHR210cFpBUDdWdGZZa3NhVmlNcnBPbGlKT1lCQkIzTQ?oc=5",
+   "publisher": "openPR.com",
+   "published": "Sat, 05 Dec 2026 04:26:03 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "email deliverability"
+   ],
+   "title": "PowerDMARC Named Leader in DMARC Software for G2 Winter 2027 - FinancialContent",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDlPSnpQZVZDQXZ4TDhnWWtmOE9hV013ZUQxNDNQNklaQTdacldGQ205U080Q2RENFgyWUtwd3I3MV9JOHRSSHpXRlhfNldjRHVhcTBKX2Q5bF9tSURtWGNUNUxSRWQ3RGVMOGdZYW9nc290WnVkQzBOR2FPTzRLSnFhUnZ5SzZZSWVYOWF5bFdPTVp1X29kQTlYX3QyLVhvUm5lZnhQakxLNkcwOFpfclozX2daR2VxN3R3VzczVEFvb0RK?oc=5",
+   "publisher": "FinancialContent",
+   "published": "Sat, 05 Dec 2026 01:40:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "email deliverability"
+   ],
+   "title": "Top Realtor in Fremont, CA Notes Growing Client Demand for Personalized, Hands-On Real Estate Guidance - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNHZoQlBIU2JrZ1dTcl9sZGdhYzFETzhGQW5Fek1xckR1VVZoUlNpUUtkR3lfQWVqZDNDSWpfc3NVeVBRRlVRQjQyVS14YXRTcjMtU2Ewbms0ZDltcUJvTUtTbzh4QVQyamxvVU5KUUxsYjhJQzRYbkhpVTJRUGdDNjVBRHZvbGw3VTNQVlVjc1JuQW8?oc=5",
+   "publisher": "openPR.com",
+   "published": "Sat, 05 Dec 2026 04:02:04 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "email deliverability"
+   ],
+   "title": "Affordable Heating and Air Highlights Heating Repair Services for Homes Across Los Angeles and Ventura Counties - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb3MxQjFISThDWUlPYkNEQkhUMlA4NzMxOTZiOWJtRGllTTlWS3dsSEJ4WDVRSmt3akxLUHM3cGRwZy1QUDRrcDR2TWxZY1M4REdOQ1JZS2lTRmVTOU0tbzd1Xzh6c2l5LXF5bDZweFRqZmdmcDBuUDZyMEJMVWRtR2k5UmdkVENMQl9EZWE0SE9JR1FkWWZabTVvSG1QQQ?oc=5",
+   "publisher": "openPR.com",
+   "published": "Sat, 05 Dec 2026 04:28:03 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "email deliverability"
+   ],
+   "title": "Nangs Delivery Highlights 24/7 Culinary Cream Charger Delivery Across Major Australian Cities - openPR.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZW9jR2dKZlhsUGUxNlhPcnJkZ3B0SHJKVzlnRTZBUF9qbVZvZnBNbXh5T18tU2docU5zN19NaENjSDBtMC1wdUhLVTlRd1JKREVpZTNTQlc4bVVyY21IV1pBbkNySXRTNFRCU0g1eWJ2VVBFdFpueTdnR3ItcXQwSlhoM1hOY3NCWW03anlodTRNYkI4NExyYnVGSFJQZGs?oc=5",
+   "publisher": "openPR.com",
+   "published": "Sat, 05 Dec 2026 04:24:04 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Tech hiring jumped in November alongside AI skills demand - CIO Dive",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sT2ZfT1FvN3FlVVZXVlQ5cUk2T0ZFeHlVY3kwRUI3OC12Q0RXUlpjYURSZXc3LTRDcnhWQXktb1JaNVJjYVRyN2pVZkJQS01WMWpBWXMzdDYtOEtGZnFBRUEwVmFDX1VqbzdaS3dSSlhTQm1wSnpTaG1LNVpfUFU?oc=5",
+   "publisher": "CIO Dive",
+   "published": "Fri, 04 Dec 2026 21:02:52 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Technology workforce grows outside the tech sector as hiring activity runs well ahead of last year, CompTIA analysis finds - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcXJNT3Bya2UyQlVOUzczNnFmRkZfSF9EdlItcElJcS0xa1RnLUo3TkpHdWtwekV3TEFJYzd3ekxFMU9GQUNRMVdtQ2RXWjdsMk9FT2YwUFVCTm9MQXJ3MUZlcWFTUWd1aUotby1ZTXVJZ0x4TEdQcy1SeGc1YmhkZVNCYzFJeFkyUXQ0dTNfelI5MXJmaEFvOHBfZVNpa0Z5TlE?oc=5",
+   "publisher": "Yahoo Finance",
+   "published": "Fri, 04 Dec 2026 15:48:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Scooter: Rebuilding Sales Hiring Around Performance, Not Resumes - Indian Startup Times",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVjU3QUlISzJhQVhhRzhUSkpwc0FYS3l5Q0xEcHp2VllDZG9tRVJnMVZJYWNpU21nLXpxWFdaYV9kZkZHZURJUURlX2Q5cXhmenFuaG1Mek11V0k2Tm8zbmZZZGFEcmNyY0I5dDZzYmdOTVRWQXV5SnJJNzVQMThZTnVIRjdPdXlTNW9OMHkzR1VLeUxYYl8ydGdNZzc1WTVGVmtwY0tyNWZlX2QwaGc?oc=5",
+   "publisher": "Indian Startup Times",
+   "published": "Sat, 05 Dec 2026 07:05:48 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "IT Employers Add 100,000 Jobs in November - Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc0oybmlvMDMyTkN6bVhpWHRJamFNeXNkXzBWakRERHlSdG5IZTRsMWdYcWFPVzVrMDhwekd2UGhJYzE4X3NJSWdFendkSnRGaVljZE01a0V5UXZqaDhtaC1QSUxfblowSS1zVVVZQUJkbUhtcDhZU2VRUENMcUhsOFBJQVp0Um1G?oc=5",
+   "publisher": "Wisevoter",
+   "published": "Fri, 04 Dec 2026 21:29:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Technology Careers in 2027: Jobs, Skills, Salaries and Opportunities - Analytics Insight",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmEycFYxQ0U4aXlGSEtLb1B3VFF3WC1wS0thX3JEdkU4RzNlUlFGNGRBay1RY1UzS1FOQXN3RjRKbmQxdmp6a3RGVlBTcVB6cUZ4Rmtka08tQkNkRnluSmYzOUdtdFBKVjdobkdfWldIa0pjMVI2S1g1U2I0MHlxUzlTd1VLUXpFal9RNFZmaC10RkFlZ0pfUW9GODViU05aMzM4ZmNOSlnSAbYBQVVfeXFMUDZDQ2tTYUFFU1FzRWRUaWJNd0NidzZFaE1CYUgyVklsWXVXNFZsNDZmdkJwU254amNmUWVUU3pKYkVUd05vc0FkdUxpRExmZ2Q4Vy1QNE1fX2xyd281VDFEOHhieVc1STNZVkJTcXB1VWdFUTFyVm15RUNKa3ltTVdpYU02TnZIcGM0bHEycWVaRWd6MTR0UWlBZWZJNG91TFc5MDZLTkdFd0JCTGRfOUQ4b19BTVE?oc=5",
+   "publisher": "Analytics Insight",
+   "published": "Sat, 05 Dec 2026 04:30:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Startup vs MNC: Which is Better for Tech Careers in 2027? - Analytics Insight",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYkdGUzlVNC16bGFhTUxlQUJaOEhwMWZtX3BMdHNPVzZ0MmZVMG90WERrU2NSaTc5eDFQa0ZUZUJPaExOdmpTZTM4TWY1SVc1cTIteHUyZFk2bldkXzNkOWZ1T0wzNFJzbzE5ZkQwTzJRWlJKSDlRRVZLaW9ud0hfbE1STlJIdkdvS1BwcXVkcHd4ZTR6OVcxVEdOc9IBqAFBVV95cUxQVWVlRTM4NW1UWnBRMm9VOWdLdmlkYzE2WnN6TWRqR0ZZLXAzV19BSXBCY08wMjZiWVRyVWNvVjJmdWdUeVZVNnlfeUlLSXhFSjRXUHdTQ1djbm1Sd1lRc3FGcldwQjVFUjN3ZVYzN1pSSWJjaEpRMlp2emRnMExKcE9iWFhreTUtQm04NFlRMkw5N2pHRDRnS3NoS2VEeGEwakppSXFWMVM?oc=5",
+   "publisher": "Analytics Insight",
+   "published": "Sat, 05 Dec 2026 08:00:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "BART, Muni and the Commute Question: How San Francisco Startups Choose an Office Location - findarticles.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbko1ejlZRTFYeWFrQjFVOUtMSnVidjZRN2pTaVhFLVJtZVNhdlVFbHN1T3RhbGU1YTM1a3NXWGFaRXJ2dkRCRTQtbkVaSGRYVHhIWTRaMVhuSGxVQjlTZ1BVOVBnQ3ZCTkpPRm10anpUaU5XSllhdHAyckU0OXM1ckhrSklxSmVBSUdyRGQ1WklfdXpfczBoeEpqMlRfMFlpXzBOb1BrTkxFS1NiNkc0S1k4LU1ScWU0?oc=5",
+   "publisher": "findarticles.com",
+   "published": "Fri, 04 Dec 2026 12:53:36 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Tech layoffs 2026: Companies fired less in India this year & lesser with silencer on - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNeGZ6QVJtVm41NjNaVnhtdV9XdEN6WVNxOXFBOEg4Yk53RV9sRzNjUTVqel9BQWpQSHQ5ZkFGTktMTWxwNmRvdmpWSHhtS19mOTN4aUNQcmtqR3VaanZQdmptcG4xV3FQUllBU19IMlFLZ0RiWThUMUNuV1E2Ujk0ZXdVNWNfSzROcE1Pb0pFLUNnRG5oTTYtN0gxR1lYT1Z1RndvVl8xYkZLcEJNdTduLVVoQXI0TUhISzNXczN0SUZjZmk1VFZxeU9pTGtpVmhBaVVjci1fRDI0VEZnSzZDaThTZHU3cVdld3FQa25ZRnhnWnpxUUtzcVpuaV9SYkN3VjZiRDM4dFZQYmxLRUNGc25wb0ttSnROdXh5SFpTZXlMQVJrNlHSAasCQVVfeXFMTWNuXzhRSXlCazBQdFdEUVozcEhJY2szUFIzY0R2MXBpTmQzTmd1NEJhcEJUbmNQajluMG5POHRUYnNGTEhzOE9tMG1VRzJyMDhQVmhWQUxVSUo4V2NwYXBrUFp3dWRCd0huZHNOeURncnpkbFUzOWwtQ21fLUdNcTUxaEJ6WnNPNjQxX3FoR1JsaGZ0YTVpSjA3QzFoeXJpVzA2Z3UtaHpCQUJLOVM5UFl2ZGlnTWZCMEFpbkdFMnlvVU5UTlRuYWtXbGNCeF9yeEJXSDIyVHd4bUNoaHRPZHIwOXVwLW1YTHpNSERCZ2hKQzRaTnNNNXU1dVU5VU4yMHRDUWpKWVJpdUdWMkl5cVlaa2pYTVl5VHl2blhPU1hpMGpUc2k1allBV0U?oc=5",
+   "publisher": "The Economic Times",
+   "published": "Fri, 04 Dec 2026 19:10:16 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "[COVER STORY] Laos serves as lesser-known hub for North Korea's illicit cyber operations - The Korea Times",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdW4wX0FDREhfM0NsdXNhSG5Sa0VDeW1fMHF1X09CTVU1M3B1RjlFVkE3eWFVY1Q4WE1KUnZKdlFZNWpsaUVuVVpnLWVzMW1SQklBc3FJenV0OVE0ckVDWU5HekR3LUNfZVUxVHBHUk9CamVpTmpSa21uUTg3Vk4ybGdjdEZRc1RmR0QyNGJpYUdjNnd3NkNlSHFPSDhGaEJIbU1WQklIb3hGRHExVmw5UWFNTkxQMTBldW1HOXJoaE9lSU1RR1gtanRkdXVGZmV0eUxta2UwWkhVTU9ENFlpQ2JEY0NTU2Nu0gHoAUFVX3lxTFB1bjBfQUNESF8zQ2x1c2FIblJrRUN5bV8wcXVfT0JNVTUzcHVGOUVWQTd5YVVjVDhYTUpSdkp2UVk1amxpRW5VWmctZXMxbVJCSUFzcUl6dXQ5UTRyRUNZTkd6RHctQ19lVTFUcEdST0JqZWlOalJrbW5RODdWTjJsZ2N0RlFzVGZHRDI0YmlhR2M2d3c2Q2VIcU9IOEZoQkhtTVZCSUhveEZEcTFWbDlRYU1OTFAxMGV1bUc5cmhoT2VJTVFHWC1qdGR1dUZmZXR5TG1rZTBaSFVNT0Q0WWlDYkRjQ1NTY24?oc=5",
+   "publisher": "The Korea Times",
+   "published": "Fri, 04 Dec 2026 22:00:08 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Mets hire ex-Pistons CRO Dan Lefton as SVP/Ticketing - Sports Business Journal",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMkFHQ0VOanRWSFpSYVZabllfYWtHYlFsX3oyRndJcjJqYW1oazZ5ZFRLZ21aRWtqQjQ2V2RRdzVtcHl2UzdGVlcwb2p1TGxkM3VpR25WYWZCQ2ZBYXNzQ1F5RnlmRW15TVNQQlJSazFsR0R5M2l5SXhwOTdIVmswNUd6TmhJN2RHVVdkd0E1WEJlRXpPUDF4TFlFajJqbngtTVNqWXNYR1ExZWNMUzh3?oc=5",
+   "publisher": "Sports Business Journal",
+   "published": "Fri, 04 Dec 2026 20:24:27 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "David Rice Says Builder Incentives Beat Home Discounts - HousingWire",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IR1dCT2dhaVNMcDZwMnpfZlk3U0FzWWwweWJNdURUdy1Ib296ZF9UaEpoRU0tbzVsSnZiRGtXMjVqNVhnZTZrT2QwSjlZbzh0QkZ6ZDB0X3JDdzhCNnJCNDJUcUIzTWVpUUZMSWRZamVpN1g3Z0dZNQ?oc=5",
+   "publisher": "HousingWire",
+   "published": "Fri, 04 Dec 2026 17:15:55 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Salesforce and OpenAI bring CRM workflows to ChatGPT: Can AI agents transform enterprise operations? - ET Edge Insights",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNXR0UHVoU1gtanI3eERVMHNYcnczWkR1X080OGhLdFNzS2tfbVBtc2xCV1RuV2NOTDRsNnhLeGtjZ0NVU0w4aVpGaTktUDYzV1FhOUJqbGNmQkNONFlUUkk4SlYtZmhJYUhHSHR3RUhhNFo4N2xnc0x5Ri1BM0YwWGZKTllyaTlPSktIbU9qS3VvYV9qZmR6bVR0SFBLaF80TTB4bjNpTU11Z1JSckRZREVib1ZGMU94WUxyakVNNW1BNkNqdGNkUVJlaGxOOWFwclVRdVVCa2Rta3k0V212TnZfeV9IYnZ2OFZjbmFVRnhfMDhG?oc=5",
+   "publisher": "ET Edge Insights",
+   "published": "Sat, 05 Dec 2026 03:30:05 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Jobs Board: Channel sees key hires - Data Zoo, Sanas, Cambium, Groq, Corvex… - IT Europa",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZEtpNzgxdm9sNG1IZXdreWJJUzhEZDVLSHF6bDFXR0Nra3phUFJiYUIyT1ZWSUZUUHk2ZjY4dFpCNW9mcUdhRXdKRmphRlptd3RSRzhCaUdTbldXcTJlWmJBNU1YMzliVVdyUDVjd0FXSFJfdHpGMGt1Wnh2Z2w4eUk4ZTlRWXV2OFNxZWtTSjFSWEtyazkwMVNZTnZJQWc?oc=5",
+   "publisher": "IT Europa",
+   "published": "Fri, 04 Dec 2026 17:49:36 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "InMobi Advertising appoints Romesh V as lead of revenue operations - Indian Television Dot Com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYm9fLWRMTFBzRU9YcDFtdVVUMms3T2xfalh5dkxaRHNjWVNhZEFYNE1fN3BFd05XVzFHS25vYWt4NDA4QUdrMngtVlhVUllhbEd1ZFF3bHNWeGFzMFRqYTZXQmlLRmNRaEF5M2MzTmRKRFNZX0pjQ1ZCczJCblo0d3lsM0sydWd0aElXQzZSeGlLOXY3RlI0end3aDVhR0d1dGc?oc=5",
+   "publisher": "Indian Television Dot Com",
+   "published": "Fri, 04 Dec 2026 12:58:31 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Mets Hire Dan Lefton as SVP, Ticketing - Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2oybUV2NnJwMUY5RWdHT0xldHRLZ0d4ZXBZdDViZmVleFd1Zzh1OHY3YkttUFpyXzJYQU9WXzh1UktVa0kzVUdJYzRRUlVvYmVDaTdZMmZVelROZUxEMHRtdlJfVzlWRFdrYnRSbzJGU1pCT0k0b1k1Z0V4eGVYbG0wbkRnZ3J0cHZJSGY0b1BNaUxyWlJSYg?oc=5",
+   "publisher": "Wisevoter",
+   "published": "Fri, 04 Dec 2026 21:29:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "North Korea Uses Laos for IT Worker Operations - Wisevoter",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ251UlJMQTgySGV2RzlGcHhCZVBIdjdmaGtHOXdjRkVDcHMwQVJtbmJpcmtrdXRCXzd6VThELTlrbTFKMndfRncyM1cwUjF5eUVoUkY5MmZiR3dYTWFMS3NCdVhZVER2UEtlRzJwZG9tVlZwVkdxdHpVOWlxUTllTUcySE1WNFROdm4ydQ?oc=5",
+   "publisher": "Wisevoter",
+   "published": "Fri, 04 Dec 2026 23:14:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales intelligence"
+   ],
+   "title": "Labor Day avocado dollar sales rose despite reduced promotions - www.bluebookservices.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGJuUE9pb0lzb3phVi1kZE5mczhBa2ZvZlFicWFVaHJYZEdDb0I5TlBqaThSTUs1OU45WG53YzBVNWFQNXF2eTg5d1ZxS0s0VkYzYVdDNFZhZmlkUUNFZzFWNFBIQ1hTN2dZNDh2QjFvSHhyTVNmbDM1RlNrVzQ2YjBKZTRtNS02U2ZXN0ZobHNFMGlGa1cydURLZk0?oc=5",
+   "publisher": "www.bluebookservices.com",
+   "published": "Fri, 04 Dec 2026 18:44:07 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales intelligence"
+   ],
+   "title": "Kidbea Reports 67% Revenue Growth In H1 FY27, Nearly Doubles GMV To ₹69.21 Crore - IFAB MEDIA",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0wTGpmbEhaaXI4dVcySy1CRTJ2YVFJeUZNcEpfaWFXamNYSk1aQ1ZiOFpoVnB3V3FzRkdxOXNhUElndEdLbnRtZFpCWVVVSlpwTlpRYjYxUlZ2c1g2YjdRY1l3?oc=5",
+   "publisher": "IFAB MEDIA",
+   "published": "Sat, 05 Dec 2026 06:39:24 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales intelligence"
+   ],
+   "title": "The Produce Moms partners with Sooth to help produce brands predict consumer buying behavior - www.bluebookservices.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNFVjTnd5cTdYOHQ2UEF3QTdkd0ViUktJX2Iwb01iTk9MLV9sMUpBcElXTl9UbXU3MlVOdDBidzBSOEV5UFVFUkF1OWZNRjAwblJCeFktWkktc3dpNk9HY1RjTzFNa25ueFE3Ung5MTdEdGdNeThoSXhQbndDVXU2aGp0S0w3LXgydTV3WTNvZEZxbDNIcWVHR3hfdjl1eXJpWmlHNURVN041VHBhYkNvT2ltVGxSX25uRVdtd2Z4ZEdMS3JE?oc=5",
+   "publisher": "www.bluebookservices.com",
+   "published": "Fri, 04 Dec 2026 18:44:07 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales intelligence"
+   ],
+   "title": "Kidbea nearly doubles H1 FY27 GMV to Rs 69.21 crore, EBITDA margin rises to 7.16 pc - ET Retail",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOcHZwX3M3WDBrbTFtbmd6bW1YeVZ5VHNJQUhIaS03WWlySEdQU19SQjgyTVBGYllYZl84b2RIcko0dzc1MEZfcGl2YkNuVGtldnFmWkpodDl2SlFBcmxhblpWQ1dmWnR6S21VOG02UktzTnRPSTlOa3ZXTkZPeGRYRUMzMXl5S0p6VkdQcEpjYmdkV21CbDF3NTliYkVZYjc0clBYWWdFb2IyT1B6dXFsX3dZVVJVNXVnSG5ZcDROeVpCMDBMa2E2RTRSY0ItTlVZcGsxNDBqeVVFX0Z0SW96UWxCSkJ1bUI2Y2VURGJwaTN5Sk5ZR0ZWc2xsbmVNT3REaE91WWQ0dmk2TVBubFJkamp5TdIBgwJBVV95cUxNWHFDTGtlSzg3Nmo1ZXZYYUNlVUQwcVNGMDNBdHc0YmFOeWttVEZ6WEdqdkRVcFhVMGNGR0M4VnQxWkUxQkVrdjdJRWpWVUhrWmJ3TzlydWRFVENIZXROcXFEc3k0US1PeG9ldlZfVzlxaTJGaUlNbDRDOVZ6QUJqc3R2QTg2NFdPNzdLZGVfODFsdTg3U09WSkpLaWp0Z1duV1p3LUxBN3hwejhla2I5TGF0eEhDc3BkZXFEVVluZnhFNS1jQVF0d2tnQ3FvUHVUaEdKa3FBc01XZmlRU0w2TlFVQlZUMzdUSDRQRjBoTGJLeTZTQUU4aElHNWkzd0dra2Zj?oc=5",
+   "publisher": "ET Retail",
+   "published": "Fri, 04 Dec 2026 13:22:58 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales intelligence"
+   ],
+   "title": "Kidbea Reports Rs 50 Cr Revenue in H1 FY27, GMV Jumps 97.6% - Apparel Resources",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3gtS3dTalRjdTYydkU0d1U0Uk12RFFUbDhabGRMSGRJODhwRjVnQ29EVjVJUVJLX2Rac1NPWDhuQTBiaGVMSE1ranBxa3FWR2I3MVFNa1RqS1ZOc3ZwOGZsenhNVm9laTdZNmpybEtaX1Z4MVRidlVOejQyakxnb0dPWkhselZzdlRWTEM0bU55Zk1JY0U3WU9tclpIRXE4SHdkNHJTNXM?oc=5",
+   "publisher": "Apparel Resources",
+   "published": "Fri, 04 Dec 2026 14:26:35 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales intelligence"
+   ],
+   "title": "Bolthouse Fresh Foods debuts winter-themed carrot sticks - www.bluebookservices.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcjBSMXI3SkYway1pcGt1OVZYN1Z5SndaVHdWN3hibWRudTEyQnlrUVc4MGVUODFnT1VEdTNzb2FsN3FPM01lT1JhWkJVZU1wNGlZQktFRG1HRmhnVHBxdUNITVBVLVNsNy11YkoxSlByQjFBLWR0NDMwV0liVXJNMEtUcUFYZTlwWlZOUGZZRkJJMjFH?oc=5",
+   "publisher": "www.bluebookservices.com",
+   "published": "Sat, 05 Dec 2026 02:11:23 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales intelligence"
+   ],
+   "title": "Leigh Jasper - Co-founder and Co-CEO, Firmable - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HZmlTT0ViWU95UGRUdVdSczdZVEdEczR5eU5VYzhDYTQ2MmRzbVU1QXgtcWgzMm8wRjVndTlWX0dpbF9BTlBn?oc=5",
+   "publisher": "yespress.io",
+   "published": "Fri, 04 Dec 2026 18:05:38 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "intent data"
+   ],
+   "title": "Some of your new customers would have bought anyway - Ad Age",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVnpvcTV5R01xaTJIemFxQi1FbzJ3RTE1S09jMmVCT0xGMXZRNFV2ZllPVDRSbHJxSFY3LS1jdXZvSThNcW9GbWQ2RWkxTmhRRUh0VG9FY0VJS05STVhqNVpWbzJ4NWhaUFN4dDVBTzh5UHZIbjRjNTlBNkVFdlA4VzN2aHdmM1RGM3ZUM0NBSU9zZ25tc2N4WjNNaEN4QTU5RWtnRWRURzZqdE9yLXl4dQ?oc=5",
+   "publisher": "Ad Age",
+   "published": "Fri, 04 Dec 2026 14:00:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "intent data"
+   ],
+   "title": "Europe Can Open Phones to Rival AI Without Closing the Door on Privacy - Tech Policy Press",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLURjRU4tVk5yblBjX2VzVmdnUjZ2ZEx2b1pIZy1IQUFTbnFIQkRNUG9qWjJjLTc5RWZLLWJyTkNOdDhKelZhN0Z6NkthSFRMRm1LeTRUeTNZTERJMUJRVjdJVWVxeGYydXhrV1dGNGpsdVExSTBnWVJBcjJBRHh3V0E0LW0xZ3NHTzVjTFhpMTc4WURjMU1UY3llSQ?oc=5",
+   "publisher": "Tech Policy Press",
+   "published": "Fri, 04 Dec 2026 18:05:12 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "intent data"
+   ],
+   "title": "Five Demand Gen Predictions for 2027, When the Buyer's AI Shows Up First - IT Brief Asia",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVk5zYktUbDZvMXc0VDgtVWZjSmJRbTZNYmNUVjlTdzdZcFhLS2FXTE04Z193azVHSlJ1ekRVa002MEV1YW1sWVFrbEdHTGxab1JWWEQyNWtfdW10TkFodG1jRno1NG1sNE42dm1BRFdOTE8tZXQwbGIyeF9oT0pIZmpjMzlIUENVS0x2cmtVYTJxNTRveWpUVWJORGFfcU0?oc=5",
+   "publisher": "IT Brief Asia",
+   "published": "Fri, 04 Dec 2026 20:48:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "intent data"
+   ],
+   "title": "How enterprise brands turn MDF and co-op budgets into quality leads - TechRadar",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbzF1UFRDQm5XQXQ5Y1Q2aHNJTVFPakxmVld3aGVTdENBdUNNc3JqZDFpeTJ6OUtLOHpkUUprMldZTHBPcjNGMWhmZmpCdkVwRTRGQmFPNzFqY212WUtNTHk4WmtDWF9RbW9ta3FQSi1fVDNMbUZPZkhfdHd0MGZHbFB5a2pTVFdoVVR0N3BNc2o3dnlldFJtaHM0djNjQQ?oc=5",
+   "publisher": "TechRadar",
+   "published": "Fri, 04 Dec 2026 15:06:49 GMT",
+   "heat": 1
+  }
+ ]
+}
