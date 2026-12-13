@@ -1,0 +1,751 @@
+{
+ "date": "2026-12-13",
+ "collected_at": "2026-12-13T18:38:10.605648+00:00",
+ "counts": {
+  "hackernews": 46,
+  "google_news": 21
+ },
+ "hackernews": [
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+   "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50875995",
+   "points": 422,
+   "comments": 571,
+   "age_hours": 5.5,
+   "heat": 313.02
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Ask HN: What are you optimistic about?",
+   "url": "https://news.ycombinator.com/item?id=50872798",
+   "discussion_url": "https://news.ycombinator.com/item?id=50872798",
+   "points": 478,
+   "comments": 905,
+   "age_hours": 14.4,
+   "heat": 244.63
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "The abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "discussion_url": "https://news.ycombinator.com/item?id=50867875",
+   "points": 603,
+   "comments": 563,
+   "age_hours": 24.4,
+   "heat": 125.85
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Apple's password reset is offline with error 503",
+   "url": "https://iforgot.apple.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50875702",
+   "points": 282,
+   "comments": 136,
+   "age_hours": 6.0,
+   "heat": 104.84
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "I found re-used images in Alzheimer's papers",
+   "url": "https://science.caseyhandmer.com/alzheimers/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50870018",
+   "points": 664,
+   "comments": 300,
+   "age_hours": 20.9,
+   "heat": 103.28
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "First Steps on a New Server",
+   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50876802",
+   "points": 204,
+   "comments": 112,
+   "age_hours": 4.2,
+   "heat": 99.87
+  },
+  {
+   "source": "hackernews",
+   "query": "cold email",
+   "title": "Ask HN: What are your favorite niche books?",
+   "url": "https://news.ycombinator.com/item?id=50865757",
+   "discussion_url": "https://news.ycombinator.com/item?id=50865757",
+   "points": 448,
+   "comments": 496,
+   "age_hours": 28.3,
+   "heat": 93.98
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Disappearing White Christmas",
+   "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50874752",
+   "points": 282,
+   "comments": 157,
+   "age_hours": 8.1,
+   "heat": 93.87
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "The extended Riemann hypothesis",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50870672",
+   "points": 450,
+   "comments": 261,
+   "age_hours": 19.8,
+   "heat": 82.51
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50876644",
+   "points": 178,
+   "comments": 89,
+   "age_hours": 4.4,
+   "heat": 80.71
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Memory safe C and C++, checked at compile time",
+   "url": "https://safe-c-project.github.io/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50873078",
+   "points": 302,
+   "comments": 199,
+   "age_hours": 13.3,
+   "heat": 79.06
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Why JRR Tolkien never goes out of date",
+   "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+   "discussion_url": "https://news.ycombinator.com/item?id=50870982",
+   "points": 147,
+   "comments": 330,
+   "age_hours": 19.2,
+   "heat": 70.06
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "discussion_url": "https://news.ycombinator.com/item?id=50861500",
+   "points": 848,
+   "comments": 201,
+   "age_hours": 41.5,
+   "heat": 61.13
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Cat Petting Simulator",
+   "url": "https://pet-the-cat.pages.dev/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50869171",
+   "points": 450,
+   "comments": 139,
+   "age_hours": 22.3,
+   "heat": 56.69
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Installing PWA just became way easier",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50871407",
+   "points": 284,
+   "comments": 148,
+   "age_hours": 18.3,
+   "heat": 52.22
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+   "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+   "discussion_url": "https://news.ycombinator.com/item?id=50875205",
+   "points": 167,
+   "comments": 65,
+   "age_hours": 7.1,
+   "heat": 50.65
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Critical security update in Home Assistant 2026.12.2",
+   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50867211",
+   "points": 269,
+   "comments": 171,
+   "age_hours": 25.6,
+   "heat": 43.04
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "discussion_url": "https://news.ycombinator.com/item?id=50867196",
+   "points": 385,
+   "comments": 80,
+   "age_hours": 25.6,
+   "heat": 38.35
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "discussion_url": "https://news.ycombinator.com/item?id=50876782",
+   "points": 111,
+   "comments": 23,
+   "age_hours": 4.2,
+   "heat": 36.49
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Ask HN: Has anyone written a complex software system with Claude?",
+   "url": "https://news.ycombinator.com/item?id=50876719",
+   "discussion_url": "https://news.ycombinator.com/item?id=50876719",
+   "points": 32,
+   "comments": 52,
+   "age_hours": 4.3,
+   "heat": 31.31
+  },
+  {
+   "source": "hackernews",
+   "query": "AI agent",
+   "title": "Show HN: No Slop UI",
+   "url": "https://no-slop-ui.dev/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50865101",
+   "points": 193,
+   "comments": 129,
+   "age_hours": 30.1,
+   "heat": 28.15
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "'The era of NDAs is over': Tech companies retrench under pressure",
+   "url": "https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006",
+   "discussion_url": "https://news.ycombinator.com/item?id=50878719",
+   "points": 38,
+   "comments": 14,
+   "age_hours": 1.5,
+   "heat": 24.03
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+   "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+   "discussion_url": "https://news.ycombinator.com/item?id=50872883",
+   "points": 172,
+   "comments": 23,
+   "age_hours": 14.1,
+   "heat": 23.66
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Oxford Handbooks",
+   "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+   "discussion_url": "https://news.ycombinator.com/item?id=50873458",
+   "points": 69,
+   "comments": 46,
+   "age_hours": 11.7,
+   "heat": 19.81
+  },
+  {
+   "source": "hackernews",
+   "query": "funding",
+   "title": "A list of 300+ Android phones running iOS 16.7 to iOS 27",
+   "url": "https://hackios.appaiproxy.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50876712",
+   "points": 38,
+   "comments": 20,
+   "age_hours": 4.3,
+   "heat": 17.92
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+   "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50871717",
+   "points": 131,
+   "comments": 19,
+   "age_hours": 17.6,
+   "heat": 15.65
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Ask HN: How unsafe are old devices?",
+   "url": "https://news.ycombinator.com/item?id=50869932",
+   "discussion_url": "https://news.ycombinator.com/item?id=50869932",
+   "points": 55,
+   "comments": 59,
+   "age_hours": 21.0,
+   "heat": 14.07
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+   "discussion_url": "https://news.ycombinator.com/item?id=50868206",
+   "points": 70,
+   "comments": 55,
+   "age_hours": 23.9,
+   "heat": 13.32
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "C and C++ with compile-time memory safety guarantees as strong as Rust",
+   "url": "https://github.com/safe-c-project/safe-c",
+   "discussion_url": "https://news.ycombinator.com/item?id=50869995",
+   "points": 50,
+   "comments": 45,
+   "age_hours": 20.9,
+   "heat": 11.42
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "SSH-only operating system for the Macintosh SE",
+   "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50872481",
+   "points": 62,
+   "comments": 13,
+   "age_hours": 15.4,
+   "heat": 8.94
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Unblockable Communication with Gravity [pdf]",
+   "url": "https://arxiv.org/abs/2511.16710",
+   "discussion_url": "https://news.ycombinator.com/item?id=50872467",
+   "points": 44,
+   "comments": 20,
+   "age_hours": 15.5,
+   "heat": 8.51
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+   "url": "https://100toolkit.com/blog/uvb-76/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50869673",
+   "points": 56,
+   "comments": 21,
+   "age_hours": 21.4,
+   "heat": 7.86
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Is your son giving his computer an allowance?",
+   "url": "https://dennis.text-incubation.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50869132",
+   "points": 44,
+   "comments": 25,
+   "age_hours": 22.4,
+   "heat": 7.3
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Show HN: Hacker News Power Tools",
+   "url": "https://veeragoni.github.io/hackernews-powertools/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50867755",
+   "points": 39,
+   "comments": 22,
+   "age_hours": 24.7,
+   "heat": 6.0
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "One-shot fifteen minute game creation as an AI benchmark",
+   "url": "https://news.ycombinator.com/item?id=50864361",
+   "discussion_url": "https://news.ycombinator.com/item?id=50864361",
+   "points": 36,
+   "comments": 23,
+   "age_hours": 32.3,
+   "heat": 4.85
+  },
+  {
+   "source": "hackernews",
+   "query": "B2B",
+   "title": "At least 11 killed and 1600 injured following blast at Serbian explosives plant",
+   "url": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+   "discussion_url": "https://news.ycombinator.com/item?id=50865514",
+   "points": 36,
+   "comments": 17,
+   "age_hours": 28.8,
+   "heat": 4.51
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+   "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+   "discussion_url": "https://news.ycombinator.com/item?id=50870210",
+   "points": 30,
+   "comments": 12,
+   "age_hours": 20.6,
+   "heat": 4.46
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Deconstructing Creativity [pdf] (2009)",
+   "url": "https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf",
+   "discussion_url": "https://news.ycombinator.com/item?id=50869011",
+   "points": 29,
+   "comments": 6,
+   "age_hours": 22.6,
+   "heat": 3.17
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Introducing Powercore | Tesla Megapack",
+   "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
+   "discussion_url": "https://news.ycombinator.com/item?id=50868312",
+   "points": 26,
+   "comments": 6,
+   "age_hours": 23.7,
+   "heat": 2.83
+  },
+  {
+   "source": "hackernews",
+   "query": "B2B",
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "url": "https://www.bbc.com/news/articles/c3qj51gwwv2eo",
+   "discussion_url": "https://news.ycombinator.com/item?id=50869372",
+   "points": 21,
+   "comments": 7,
+   "age_hours": 21.9,
+   "heat": 2.76
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "I looked at 767 YC startups",
+   "url": "https://chrystianschutz.com/blog/yc-767-startups/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50868371",
+   "points": 17,
+   "comments": 9,
+   "age_hours": 23.6,
+   "heat": 2.61
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+   "url": "https://garo-lang.interjectedfuture.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50809004",
+   "points": 72,
+   "comments": 21,
+   "age_hours": 123.9,
+   "heat": 2.38
+  },
+  {
+   "source": "hackernews",
+   "query": "LinkedIn",
+   "title": "Alice Huang ran Megaspeed-linked firm for months after official departure",
+   "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50869862",
+   "points": 27,
+   "comments": 1,
+   "age_hours": 21.1,
+   "heat": 2.35
+  },
+  {
+   "source": "hackernews",
+   "query": "B2B",
+   "title": "Acorn Computers co-founder Chris Curry has died",
+   "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+   "discussion_url": "https://news.ycombinator.com/item?id=50864383",
+   "points": 37,
+   "comments": 1,
+   "age_hours": 32.2,
+   "heat": 2.31
+  },
+  {
+   "source": "hackernews",
+   "query": "AI agent",
+   "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+   "url": "https://cribbinsb.github.io/nanocodec/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50866957",
+   "points": 22,
+   "comments": 3,
+   "age_hours": 26.0,
+   "heat": 1.95
+  },
+  {
+   "source": "hackernews",
+   "query": "AI agent",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+   "points": 18,
+   "comments": 0,
+   "age_hours": 21.3,
+   "heat": 1.45
+  }
+ ],
+ "google_news": [
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development",
+    "revenue operations"
+   ],
+   "title": "Loreal Lynch - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE91c2Nub3ZOV3Iyc2VmZjRnY1VqM0xLZG96YVdWbXQ2S3o2dUo1NU91X2VieGsyMVBxcF9qMkc3SVNIbGh1enJ3?oc=5",
+   "publisher": "yespress.io",
+   "published": "Sun, 13 Dec 2026 07:27:30 GMT",
+   "heat": 2
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations",
+    "sales intelligence"
+   ],
+   "title": "GTM Partners - Go-to-Market Advisory Firm - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fQkpweXJqR1V5bVRta3VRaDBZcE95RU4tbHR5XzhNeGgzREtDRU1IT1JueEl4MjJGak1NeUJjTEZMNXJtZ0NJ?oc=5",
+   "publisher": "yespress.io",
+   "published": "Sun, 13 Dec 2026 07:27:30 GMT",
+   "heat": 2
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "Parallelle Rebranded to Afform. Here’s How the Founders Survived the Switch - 1 Smart Business Story",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTnZPMHU1dXVSZ0NTRVExZUUtTGtaR0E3eEJmVzhPWjI1YTRuWUkwNXp4YjV6T2RZMTEtcWVZM0o5YlRQY0VGUXUwS1JkME9obWJJTGNRdF9FbVdUeW1vSHFmUm9XUDhma3JUbFJHZXd0dXdzM2VPc3hkUmhtSnZPRkZ4MGIwejFILVVpVk9FNW9LbThoTUE1WXlJUkVfUUd2YnQxR0cyaEV2S2xfQnhUTDZrTHg5cjl2TGd3XzlSdlktY1huRjN4U2pKZF9WR2M?oc=5",
+   "publisher": "1 Smart Business Story",
+   "published": "Sun, 13 Dec 2026 15:02:10 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "- 30 B2B Marketing Hooks, 10 Cold Email Openers & AI Reels - iTMunch",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUdhN2VfT1piamZpYkZlTE5CMWhBOUptY2J5NlVUbHVFanBTMmFXRVJwNEdTSHNvSlp0b1F4SXVfS1JScVpFYVEzX2dFdHh3SDRyNzVvQU03QzVsUFFUdjEwSnFPbWpaQk01UGVhZWlkWEpyY19WNkVfMWJHOVNoTg?oc=5",
+   "publisher": "iTMunch",
+   "published": "Sun, 13 Dec 2026 10:16:02 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "- LeadIQ Pro: Lead Enrichment And Data QC For Sales Teams - iTMunch",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zMnZBclllelJuVXhEUFpfUTlCV0pwMWFFc3g1dVlPRmhCLUhtVDBBcThrYWpYdkNZb3pkLW04eXFyUzRZLU5BSGcxWG1kRUNzdTlYcVNvOTdCekJEeVNEU2FFNVBDUQ?oc=5",
+   "publisher": "iTMunch",
+   "published": "Sun, 13 Dec 2026 10:18:54 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "- India’s SIM-Binding Rule: What WhatsApp Users Need To Know - iTMunch",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DUDhZWkF2bEpEOE42TTlmUkZGTm03SjZQRzNKZ0huWnBzUkJCRFdCejA4MFViZDE1bjhMM0gwOUdQbXFWUHVyZGVaUHhoWnhuZ2Q4VmdPZ05fRGpmLWN1MmNNUGZQUW5o?oc=5",
+   "publisher": "iTMunch",
+   "published": "Sat, 12 Dec 2026 22:15:26 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales prospecting"
+   ],
+   "title": "Ken Osborn - Executive Director, Global Enablement (GTM), Octave - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE93dy1PSmtXUDcwXzYyaEJqR1V2UW96Q3lKZHhBc0YxRmRmZmQxSnk0eVRhZWNNb0lGR3Z5M2Q4bHZJV0Jo?oc=5",
+   "publisher": "yespress.io",
+   "published": "Sat, 12 Dec 2026 23:28:23 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "SARTORIUS AG V (SRT3.HA) Q2 FY2026 earnings call transcript - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQTlMYmpzV1dIN2dCZ2Y4YWdscy1NUDQ5eHZiM3R4RXpEb1YxSUZEVmJHV29WZDVud0p3X1pvRnJxb3oxZV9RM2tMcEtQMjRkMmFaaDVvV19DTnJURjhlRFpQVEkxTXdiQ09Rb2tKUTdlb1VpYnlYY2pxS1dDU2MtVlgxd2tWRDFyUF81RFRnUmgtVUx5?oc=5",
+   "publisher": "Yahoo Finance",
+   "published": "Sun, 13 Dec 2026 09:07:05 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Former Insurance Executive and Health Advocate Tyrone Lowe Has Died - Starcom Network",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnV1VGxjZEVYTk9tR1pKUjdkckhIYzJxaVA2QkttS2hJYXFWaHlYdF80MktZZWZBZkl6X3Z2QnhGYmhQbnJtVmI3TGNPVzJrUGQzNjI4ei0tbmtJdVpNblhpa1JKZG91UmEtUC0yYlpjWFN0VmZYbC1XU2Vnd2tEaU00Qzk3NG5POFZCM2t6bXRIakRtRW9POFVKenBQaWdSOVlLay1VMWVIZmMwNzBjcw?oc=5",
+   "publisher": "Starcom Network",
+   "published": "Sun, 13 Dec 2026 10:54:55 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "outbound sales"
+   ],
+   "title": "Zoom’s Freemium Video Communications and Enterprise Software Model - MarkHub24",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTVNfWjFZdHB3QjhIRFplOUY5MVo3UXF5VW5kMEVTNlFpYUxySmFXSFhCZ0FWS2xmeFJMRTdESVNOUGRjVDRhTllXd0FkTkcybkhTaTR4ZWNqVHpJSTZWV2M3NGdLM2tKQ3duSXF1bjVMVjlFZFRQcW9BUkVDaDk2T2RFeUZtQm4tRzFWVTY2VW11WmV6c2lINnEtRjdNdw?oc=5",
+   "publisher": "MarkHub24",
+   "published": "Sun, 13 Dec 2026 05:07:30 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Sources: Utah Tech hiring Northern Colorado's Ilaisa Tuiaki as head coach - FootballScoop.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOVpfbl83dzA3dk9Od1ZmbWVBd3llWThna0phLWFCeWNVN3ZVQnIzZTFOUGs4VDNPaTlpdUVoUWwtS0hUMWZ5aUFxWUtpY3V6ZEVBQmNJMmVwajROTDJSb1VBdWxQcDlHZVlETnJHZ2JRM0pPRkdSdVZmR0gwM2pvQXpRMDBKZjZHV0F3c1lLVE9zSVBIS0FiQ2NZTnVfaFR1akpsMWVvUUpNN0NV?oc=5",
+   "publisher": "FootballScoop.com",
+   "published": "Sun, 13 Dec 2026 16:21:05 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Holiday delivery costs rise due to fuel surcharges and steeper free shipping thresholds - Orange County Register",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNGVpVFNmQThreFlOU3h4MUlTSF9JTTJ3S3Y2eGlCQ1owWDJrb3B2V3ZfX095bDlRazZKR0ZiSkJ2N0JYbVlFUk85Vk5COGQyR0M3VWRacjZzWEtfUW8xWlU2RVpSR3JXeW5xV084STVSWGRHbDltZTJFWk92eFUwMEdBbTRlNm5GUEZ4UndSZTFmcHFNeTdVaEhPQlRvWTJoRlVCTEJ1Tk1rNDZhd1E3Mkt1RGc3WkZsN1dWbjFHbEFaNXN0?oc=5",
+   "publisher": "Orange County Register",
+   "published": "Sun, 13 Dec 2026 18:04:51 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Girija Shetty Featured In HR Association Of India's Women Leaders Powerlist 2026 - All About Belgaum",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1RYZ3pSTl9RWW5uUmc5QVZBSG1WOUYxdHVVTFZwc0RTNUFwSzRkU01yRHpVU1JWRTdGV3U0LV9DZWdzUTZVQl9DQ3A1LU5EbnU5SFowdWE4bzRIbUJWazRZTWd6OWRyUWdDY1dJZzZfVWJNQlctMEQ1UEVRa21wYmtCNWJrOGNnTWpIblNXWFZ6MEVER1hRSFE0WWtCejRnbUczT0NCYzUyUXVycVMtZkZYbw?oc=5",
+   "publisher": "All About Belgaum",
+   "published": "Sun, 13 Dec 2026 07:18:13 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "‘Americans first’: Vance praises IBM’s Indian-origin CEO for ‘ending’ H-1B visa sponsorships - The Financial Express",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONzdTWGlnX3JVa0Jjd002UDNsUzd1bzdSMkNrZ01HcEk0OEYxWlBIMVF0RFkwM0xfV1FmTFBjYlVRZ1g1M1ZMZW0zMlh6Y3JveTBFcnZmN0NTajJpb0JpQXladU4xLWkwNWhtck04anVBcFpqb00yQlBzWXZEMzFUT0UydnR3OVFTLXY0QlhkYnBBYjJzS1R6STRYVUNURHEtMUk0YWpfbHZWLW5TVGhDZzRObDRJRXRDYTRQUEJDbTVkdmRRYmNmTDI3b2xzOUlJMEptQ0J6YWlwLW9GYWVWNGQ4R1lkanhZMG9BODAzQzk0TjBDVXpvStIB_wFBVV95cUxNbEZXSDRqVnpuTWlZckFNVjBZTTBMSnZUV0tReHZrUlktVjY3SHYtdUpva3RvLW5XYkJOc3p2ZzNuX2hac1BpcEdDM3l6Z2lmOXJXS1pkV1hWN3o1aXg3SzZHNkIwVjRKdmMzWkQ0bW1yZWxqNXpqYVVrT1dCeUxOTTlSY3Vnbkd5ckY3dXU5T1JEaXNOQ1pGUzMzMWJhck9xUk1LUEdaNWo0QUt4aUtSSU9YNUh6S0xFMTktSDFUcjBpN2FSNlhIZ0Nqdmg1M2ItRUZHY0FhVEw0bG1OU1VLUzMwN1FKVlU1b0pJdDgxSDRaX2t5bU1lcTBneEVHT1E?oc=5",
+   "publisher": "The Financial Express",
+   "published": "Sun, 13 Dec 2026 03:45:13 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "LithiumBank Announces Closing of $5 Million Flow-Through Private Placement - The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbVZnSkxnQkRJejY3cmtRbVlYbUc4WW50VW9hRFZGU2NDa1ZaQW8wd3pqc1N2RVR5T21acFhjWk8xNWh0WlhtTTl4NWVvcWw0aUgtajVLZDgtUUV3RnFXRVZKTFNtZUFPNE9Nb3I1MVUzbnk5QWgtdU9JRWI4WTJJTGhKMENCOVZhS0UtYjFmRl9sNWhUb2FnbmZVSzhYT0lHbFY3LU82bm53VmtXcGkyMlNJLTJBS3BjcHdTc0p5REk3VkUxOFRyR0pWNVYyMDJUSmJLM3VwSHkwRnVyaG5nZVZ5MTFpNER3SlE?oc=5",
+   "publisher": "The Globe and Mail",
+   "published": "Sun, 13 Dec 2026 11:36:17 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Healthcare doesn’t have a claims problem, it has an intelligence problem - TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTm9Rc0htemRaTW1vVG9BaW5vbUxOWXM2dmtfdVFzVl8yMXk2TGlSN25Mc2tkNG4zejVjSGY0NW9ESnpOZEhINlBuTU5DU3RnaDljeGszdzBHd3VKQUh1b1luenZWclNEVFpTc1hhTEJyby1IS1NLNE9NX09CaHh3N1RYS2V1YlF3OE5BbGpZY0VpNEdETDdWNDhONG8xSUpnczd0T0dnd1M?oc=5",
+   "publisher": "TechCrunch",
+   "published": "Sat, 12 Dec 2026 20:50:56 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Energy firm owes Rs3.15bn in taxes - Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE83U1JpbjFYdHlzRk1KSXRqVmJtUEQxUllpSVVoZTB4aWlNeVBhYW5SUVhTNUFLRGkxMHhldGYxbEo2M2NxT2VHMQ?oc=5",
+   "publisher": "Dawn",
+   "published": "Sat, 12 Dec 2026 23:40:34 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Dallan Huff - Fractional Chief Marketing Officer, Chief Outsiders - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvaVVkMkJNa25sYTVCT0hsdXBsWkFuVmphLWNrTFcxTmRxRHMwcXZzYi1LZDNPeTdoRDRJSU1icFBNNXdWZ3c?oc=5",
+   "publisher": "yespress.io",
+   "published": "Sun, 13 Dec 2026 07:27:30 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Wynn White - Advisor and Fractional CMO, Openprise - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9mTlE4TnB6SHJIQVpyakt3eERuU1djTWtLNm5sNEFTRXVTM0dJeTVaNEZkcUpqQXd1LVdYcW1SX29aVkhY?oc=5",
+   "publisher": "yespress.io",
+   "published": "Sun, 13 Dec 2026 10:12:38 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Tyler Hayzlett - Chief Marketing Officer, C-Suite Network - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RNE5lazBSNHRJVDhpNWhiQ0QwVWM0VXU5ZURvUHozdWpkYVFDT1dIbVA5OHZMUWNSVENJTmRyejQ2WjJzbzl3eW1R?oc=5",
+   "publisher": "yespress.io",
+   "published": "Sat, 12 Dec 2026 23:28:23 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Jason Finkelstein - Fractional CMO/COO, Fello - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ycGFtUHRlS1pRazJ6dndxaVhUSGwweHFNYlpRcjdSbVNUaEpVWUdMR2s1V0Z5Q3NGemRhT2tmZE9LVHBsekxoU2tuQ2ppUQ?oc=5",
+   "publisher": "yespress.io",
+   "published": "Sun, 13 Dec 2026 07:27:28 GMT",
+   "heat": 1
+  }
+ ]
+}
