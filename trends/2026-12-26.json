@@ -1,0 +1,763 @@
+{
+ "date": "2026-12-26",
+ "collected_at": "2026-12-26T10:42:58.017344+00:00",
+ "counts": {
+  "hackernews": 50,
+  "google_news": 18
+ },
+ "hackernews": [
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51052051",
+   "points": 1143,
+   "comments": 389,
+   "age_hours": 16.7,
+   "heat": 184.65
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51053147",
+   "discussion_url": "https://news.ycombinator.com/item?id=51053147",
+   "points": 430,
+   "comments": 658,
+   "age_hours": 14.8,
+   "heat": 182.49
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "discussion_url": "https://news.ycombinator.com/item?id=51046440",
+   "points": 1464,
+   "comments": 467,
+   "age_hours": 29.1,
+   "heat": 153.18
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "End of an Era",
+   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "discussion_url": "https://news.ycombinator.com/item?id=51054158",
+   "points": 449,
+   "comments": 399,
+   "age_hours": 13.2,
+   "heat": 141.25
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "discussion_url": "https://news.ycombinator.com/item?id=51050196",
+   "points": 606,
+   "comments": 472,
+   "age_hours": 19.7,
+   "heat": 132.03
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "discussion_url": "https://news.ycombinator.com/item?id=51048937",
+   "points": 870,
+   "comments": 390,
+   "age_hours": 22.0,
+   "heat": 129.98
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "discussion_url": "https://news.ycombinator.com/item?id=51027595",
+   "points": 1940,
+   "comments": 699,
+   "age_hours": 63.4,
+   "heat": 117.74
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+   "url": "https://yle.fi/a/74-20264001",
+   "discussion_url": "https://news.ycombinator.com/item?id=51048515",
+   "points": 355,
+   "comments": 549,
+   "age_hours": 23.0,
+   "heat": 110.7
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "discussion_url": "https://news.ycombinator.com/item?id=51053188",
+   "points": 384,
+   "comments": 245,
+   "age_hours": 14.7,
+   "heat": 91.73
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51049398",
+   "points": 668,
+   "comments": 207,
+   "age_hours": 21.1,
+   "heat": 87.71
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "discussion_url": "https://news.ycombinator.com/item?id=51050528",
+   "points": 310,
+   "comments": 212,
+   "age_hours": 19.1,
+   "heat": 63.91
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51025885",
+   "points": 1457,
+   "comments": 168,
+   "age_hours": 65.5,
+   "heat": 61.69
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Evil Attractor States in LLMs",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "discussion_url": "https://news.ycombinator.com/item?id=51054983",
+   "points": 199,
+   "comments": 126,
+   "age_hours": 11.4,
+   "heat": 56.45
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51050669",
+   "points": 377,
+   "comments": 128,
+   "age_hours": 18.9,
+   "heat": 55.66
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "discussion_url": "https://news.ycombinator.com/item?id=51053511",
+   "points": 185,
+   "comments": 102,
+   "age_hours": 14.3,
+   "heat": 41.77
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Challenging projects every programmer should try (2019)",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51052301",
+   "points": 197,
+   "comments": 95,
+   "age_hours": 16.3,
+   "heat": 37.86
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Anacron was backdoored, what now",
+   "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51045657",
+   "points": 278,
+   "comments": 174,
+   "age_hours": 31.6,
+   "heat": 37.6
+  },
+  {
+   "source": "hackernews",
+   "query": "SaaS",
+   "title": "You Are Not Google",
+   "url": "https://thiesen.dev/posts/you-are-not-google/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51057654",
+   "points": 73,
+   "comments": 54,
+   "age_hours": 5.5,
+   "heat": 35.93
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "I Built a Ruby Compiler",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51053272",
+   "points": 155,
+   "comments": 91,
+   "age_hours": 14.6,
+   "heat": 35.57
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "What's New in Ruby 4.1",
+   "url": "https://nithinbekal.com/posts/ruby-4-1/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51045612",
+   "points": 276,
+   "comments": 145,
+   "age_hours": 31.7,
+   "heat": 33.91
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "discussion_url": "https://news.ycombinator.com/item?id=51058031",
+   "points": 56,
+   "comments": 44,
+   "age_hours": 4.4,
+   "heat": 32.76
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "A proposal for a new KDE design system",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51046184",
+   "points": 225,
+   "comments": 109,
+   "age_hours": 30.1,
+   "heat": 27.63
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Thin NbP wires outperform copper in computer chips",
+   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51055742",
+   "points": 88,
+   "comments": 53,
+   "age_hours": 10.1,
+   "heat": 26.46
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+   "url": "https://news.ycombinator.com/item?id=51050386",
+   "discussion_url": "https://news.ycombinator.com/item?id=51050386",
+   "points": 117,
+   "comments": 94,
+   "age_hours": 19.4,
+   "heat": 26.31
+  },
+  {
+   "source": "hackernews",
+   "query": "cold email",
+   "title": "Tell HN: Bitbucket deleted my years old repositories without warning",
+   "url": "https://news.ycombinator.com/item?id=51048950",
+   "discussion_url": "https://news.ycombinator.com/item?id=51048950",
+   "points": 178,
+   "comments": 75,
+   "age_hours": 21.9,
+   "heat": 25.86
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+   "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+   "discussion_url": "https://news.ycombinator.com/item?id=51049698",
+   "points": 193,
+   "comments": 59,
+   "age_hours": 20.6,
+   "heat": 25.65
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "I think I suffer from what I'd call AGI nihilism",
+   "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+   "discussion_url": "https://news.ycombinator.com/item?id=51051239",
+   "points": 58,
+   "comments": 111,
+   "age_hours": 17.9,
+   "heat": 25.57
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "World's largest telescope dome perform its first half-turn",
+   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+   "discussion_url": "https://news.ycombinator.com/item?id=51051998",
+   "points": 130,
+   "comments": 61,
+   "age_hours": 16.8,
+   "heat": 24.15
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "url": "https://github.com/1c3d1v3r/C-Portify",
+   "discussion_url": "https://news.ycombinator.com/item?id=51047663",
+   "points": 218,
+   "comments": 61,
+   "age_hours": 25.5,
+   "heat": 23.98
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51052363",
+   "points": 183,
+   "comments": 21,
+   "age_hours": 16.2,
+   "heat": 22.11
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Post-Millennium Problem 1",
+   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51049767",
+   "points": 151,
+   "comments": 58,
+   "age_hours": 20.5,
+   "heat": 22.1
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "France suspends online fine payments after ANSSI confirms compromise",
+   "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+   "discussion_url": "https://news.ycombinator.com/item?id=51048999",
+   "points": 159,
+   "comments": 56,
+   "age_hours": 21.8,
+   "heat": 21.43
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Zerotier Data Security Incident",
+   "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+   "discussion_url": "https://news.ycombinator.com/item?id=51045551",
+   "points": 199,
+   "comments": 78,
+   "age_hours": 31.9,
+   "heat": 21.19
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "FTLC is a _fast_ C and C++ compiler",
+   "url": "https://github.com/rysana-os/ftlc",
+   "discussion_url": "https://news.ycombinator.com/item?id=51056627",
+   "points": 55,
+   "comments": 37,
+   "age_hours": 8.1,
+   "heat": 20.25
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+   "url": "https://github.com/ErikHellman/kiri/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51051509",
+   "points": 59,
+   "comments": 56,
+   "age_hours": 17.5,
+   "heat": 15.92
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Show HN: Open-source Pixel Art games harness",
+   "url": "https://pixelart.studio/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51048456",
+   "points": 90,
+   "comments": 55,
+   "age_hours": 23.1,
+   "heat": 15.16
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Leonard Bernstein – What is a Melody? [video]",
+   "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+   "discussion_url": "https://news.ycombinator.com/item?id=51051835",
+   "points": 127,
+   "comments": 16,
+   "age_hours": 17.0,
+   "heat": 15.1
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+   "url": "https://rejigged.app/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51051252",
+   "points": 83,
+   "comments": 23,
+   "age_hours": 17.9,
+   "heat": 11.79
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+   "url": "https://mindstalk.net/vinge/vinge-sing.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51056536",
+   "points": 37,
+   "comments": 11,
+   "age_hours": 8.3,
+   "heat": 9.12
+  },
+  {
+   "source": "hackernews",
+   "query": "B2B",
+   "title": "A V.92 software modem that connects to real modems, plus the BBS",
+   "url": "https://github.com/D-Modem",
+   "discussion_url": "https://news.ycombinator.com/item?id=51048204",
+   "points": 84,
+   "comments": 16,
+   "age_hours": 23.8,
+   "heat": 8.6
+  },
+  {
+   "source": "hackernews",
+   "query": "funding",
+   "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+   "url": "https://news.ycombinator.com/item?id=51053043",
+   "discussion_url": "https://news.ycombinator.com/item?id=51053043",
+   "points": 33,
+   "comments": 25,
+   "age_hours": 15.0,
+   "heat": 8.6
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
+   "url": "https://twitter.com/elonmusk/status/2136508265571721228",
+   "discussion_url": "https://news.ycombinator.com/item?id=51056117",
+   "points": 35,
+   "comments": 11,
+   "age_hours": 9.3,
+   "heat": 8.18
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+   "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+   "discussion_url": "https://news.ycombinator.com/item?id=51058253",
+   "points": 31,
+   "comments": 0,
+   "age_hours": 3.7,
+   "heat": 7.73
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+   "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51049653",
+   "points": 66,
+   "comments": 3,
+   "age_hours": 20.7,
+   "heat": 5.92
+  },
+  {
+   "source": "hackernews",
+   "query": "AI agent",
+   "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+   "url": "https://github.com/cl3m/swift-native",
+   "discussion_url": "https://news.ycombinator.com/item?id=51049676",
+   "points": 42,
+   "comments": 13,
+   "age_hours": 20.7,
+   "heat": 5.6
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
+   "url": "https://twitter.com/MistralAI/status/2136113685974421903",
+   "discussion_url": "https://news.ycombinator.com/item?id=51050546",
+   "points": 39,
+   "comments": 10,
+   "age_hours": 19.1,
+   "heat": 5.14
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51044577",
+   "discussion_url": "https://news.ycombinator.com/item?id=51044577",
+   "points": 79,
+   "comments": 2,
+   "age_hours": 34.4,
+   "heat": 4.68
+  },
+  {
+   "source": "hackernews",
+   "query": "Gmail",
+   "title": "After self-hosting my email for 23 years I have thrown in the towel (2022)",
+   "url": "https://cfenollosa.com/blog/after-self-hosting-my-email-for-twenty-three-years-i-have-thrown-in-the-towel-the-oligopoly-has-won.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51050711",
+   "points": 31,
+   "comments": 3,
+   "age_hours": 18.8,
+   "heat": 3.26
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Show HN: Zr – Ruby compiler written in Ruby",
+   "url": "https://github.com/ryanseys/zr",
+   "discussion_url": "https://news.ycombinator.com/item?id=51054032",
+   "points": 19,
+   "comments": 3,
+   "age_hours": 13.4,
+   "heat": 2.8
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "DHS Denied Detaining U.S. Citizens; Admits to Thousands After We Found Hundreds",
+   "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
+   "discussion_url": "https://news.ycombinator.com/item?id=51044905",
+   "points": 27,
+   "comments": 1,
+   "age_hours": 33.7,
+   "heat": 1.66
+  }
+ ],
+ "google_news": [
+  {
+   "source": "google_news",
+   "queries": [
+    "sales prospecting",
+    "outbound sales",
+    "revenue operations",
+    "Apollo.io"
+   ],
+   "title": "7 Best AI Data Enrichment Tools in 2027: Pricing & Features - SSBCrack",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15NVpsbm82VTE2Q1hoNUpGY2FhdXNxOTVhV1VCSVh3NVQyZ2VBQlJZLVAxSU9MbXhyN2ZUVjhUX0ZBZ3B2RlgwaU9ndjBZYm5VenA4Mm5WMWhvbUd6a0FiVllUSU05UEk?oc=5",
+   "publisher": "SSBCrack",
+   "published": "Fri, 25 Dec 2026 15:51:13 GMT",
+   "heat": 4
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "Southwest Airlines CEO Solves Passenger's Chicago Midway Problem Minutes After A Cold Email - Simple Flying",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekZvYmI5LTRYd1liOFZpQkJzMF9qYllvZlBhbVBwT25LX3pmS3IzRXpLcDNEMkEzY1FRNHRKMnhaZ0V3UEd2WDh4S0FZQW5XVC1ObDc4QkdiTEMtMlRBUXRUcjJITE91ZE54NEhCU1QwUFhmNjFnc0toanFmdXVKYV93Ynl0UVp0THhQSXlzUnRMTGNQaXB6MUNTYVFRdndSWW5VU1piU0xEdnJs?oc=5",
+   "publisher": "Simple Flying",
+   "published": "Fri, 25 Dec 2026 21:49:47 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "How Moroccan B2B Startups and Tech Talent Can Break Into Saudi and GCC Markets Through GTM Engineering - Morocco World News",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZU9pNG5PbnpQTDBKdFZ5UkNnUGwwXzJ1alFWNzVNLXlIbmZJdDQxa09ZSE9TN25VUFp4TnZabnhkeFpkRjNtQ1R4ZDhLeF9XYWtLQTk3LVVhZTlVZS1IYnVoYnpSWXlhaHdON2hqNmdRMTdxcHZmbHhqNlZtWVFocWhTTGk4RUctR1psMlBTNDNPU2dBMXlhNG9EUmhuYjcyVzdfZ1JFdVI2YkxHN1NtRTV2dXI1cE5pTE1hN3ItNmk0Q01rS3otWC1tbFNSVVN5czZObGVvOW9BQ2FyR00zcERrODcxQQ?oc=5",
+   "publisher": "Morocco World News",
+   "published": "Fri, 25 Dec 2026 13:08:23 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "BakingTECH speakers to discuss AI, food safety and more - Commercial Baking",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlpudHdPVU1DMFBfS29vNERnaUowZm1NZEU2czFOa0stX0hraWt3bHFRY0hMbmgyX2t1X0RZejkwRnZYZEh4TlRWa2Q3UVRaT1VtMFpaX1Fma1VUUjM0dDFVdkloZFJjMC16ZWZ0S3N0MlppN2FqakRmRDlSa3lnY3Zoa2VkSWNodXR1Zg?oc=5",
+   "publisher": "Commercial Baking",
+   "published": "Fri, 25 Dec 2026 14:07:23 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Team JamBase’s Favorite Albums Of 2026 - JamBase",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4alAtY1QwWktyWDJXQ3dvbmlqMlFWSUlhSHJqZGxmRmVoZTZ4NnczeUxtNURoTzZHSWJTWUxRU1NHSUxfOER2Q0VEdDctTlVpMVdLVE9aVjlZeDNaTDQ1TEZR?oc=5",
+   "publisher": "JamBase",
+   "published": "Fri, 25 Dec 2026 12:46:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Medford Water Commission Sues City as Century-Old Charter and Control of Regional Water Utility Come Into Question - Grants Pass Tribune",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMa1N3TVpiTGU1N1MzLWNlRVFreHYteW0zR2ZJdERvUGxZNzhTTTlqYWRzZGRrcF9rRVR6RDNScjZVWXdhc1Q0UzR5QmtiejhfMEJBS1RVcFJ2WGFVS2xDdlV1YTF0OG1Gb1E0?oc=5",
+   "publisher": "Grants Pass Tribune",
+   "published": "Fri, 25 Dec 2026 11:57:05 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "email deliverability"
+   ],
+   "title": "Email Testing Tools Compared: Pricing and Key Features - www.thekeyword.co",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43WDBzTXA5dW5ZYXVNaFIydlZkblIyeGc3cFlFSlNlQjUxam8zSkoyRko0d1JuVDRRVm1sbXhLZ3hjQm5zOXU2YllPZ3pIMVBNeVNOS3I3clZYSzVucm1lMg?oc=5",
+   "publisher": "www.thekeyword.co",
+   "published": "Sat, 26 Dec 2026 07:14:40 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Big Tech Will Pay $200K for People Who Can Flip the Data Center NIMBYs - Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXAwclI2RG55RTQxZFY4ajhYOGhpWUZUSTVpSHhVVV9WV0d4XzZrWWE5anRiUklZVW9LNVdKczR6eVZSeUtRb0Fac1VMdGJRN04xTXNhSFE0Q1pXTFREVUptSVcxLWVwbTJGVFBzalJlTzRTb0VkWnllQkdQLVI4djh6M1J4Rl95VTZhX1BBZmxBME9ZZmt1b0FqVXF6NUJVZEJvR1NaQnJPa2hOTEFBOE9mdw?oc=5",
+   "publisher": "Business Insider",
+   "published": "Sat, 26 Dec 2026 05:00:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Bloomberg: AI’s power hunger puts energy traders on tech’s hiring list - Digg",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SbGh4ZHdveVZHUW9jYmppbHJlcU1sS2dNX1FTSS1aVmIxUjkxYzI4NnlTemQ0WmRYLWNzX3VneTU0UQ?oc=5",
+   "publisher": "Digg",
+   "published": "Fri, 25 Dec 2026 11:51:04 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Infosys, TCS H-1B Approvals Soar, But There's A Catch: Fresh Applications Have Collapsed Over 90% - NDTV Profit",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNm01MVYwUkhNSTF4ZWhnb2RsUjRTY1dEeWFvcmJmTWZpeE5fZ1dPMUxCRnNZZEpsZVQ3Y0tsVGxjWlY3RE53TWlRdktTR1JnMmFOVnlCV1l0STFHRTd0M2EyVEMySC1rLUtReEk5SWlEbnd3UmZ5MDNnemtlZTBkQTJwWERXODM3R2ZKdmxHcnBSSE5yTGJqRkRranZKUjV1eUZQTk14VjRKdkhTWVlwb3o1RGVhMDR1Tnp3YXBxT2Z4dFNoQU9QTC14VXprWVRT?oc=5",
+   "publisher": "NDTV Profit",
+   "published": "Sat, 26 Dec 2026 09:29:17 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Chip talent shops: Industry giants Intel, Nvidia, Qualcomm accelerate IIT, NIT hiring - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWUNDX2Z5dzA3cmh6R3d5b2w4eWhFa29sNW5zekpZWFkydDhhc0xYZGxpcjJFOWlqQWZBY0NjbjN6eXY0UmpzclJIWXh3UTJmam56R09oTDk5MzByUlNsRjk3XzhQcXJfeUxNOUVGenZWSGpLNm5sZTJLYmtlSWthY1ozNWVOSVpWWFUwRTJCWVFweDJXdDFQVlp2SGJadTFEYUhhV1FXX01RRkZWU18zUmh0WTJBZTdkczNSSlJVOWNxSEQtYWtMQk1NYzNIM2I4eWU1RWV3ZmhyX21sb2NHaWtB0gHnAUFVX3lxTE10NVh1ek5QS0UzVk93Q3ZWWEVSUnZta09EMk5HRUdQaHhVTzB6QjZvTGc4MTQ2ejJVd1ZiUk5DdkdldzBYSWVDTkpxWC1obU5aU0pJdW5GcGwyZUFPcEFCS2VGMTNhVWhKZHFnVzBvVzhObnRIc0pSeFhjSkR1QThtZUhPR01kdzhLbjJmUjJwaFpwTHhYa1prUmQ1WWZ2LUZUQ1VCZVpRbU9ZNW0wNzZHUG9EblIxSGZYcE1jV2dQZTZ0UUh1WGlBeDRrZGxCa05XdDQ2VDNJbUZocm84cU5SR2dHZEY3OA?oc=5",
+   "publisher": "The Economic Times",
+   "published": "Sat, 26 Dec 2026 00:00:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Rewind 2026: Why some banks are hiring while others turn to AI - ETHRWorld",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX1N3QlZVd0VDa0tjNzd2VUF6MElwZEt5dHl1NGk3ZU1vdzNSUDNVZ1pUdkdnN3ZOMzFlbWkxSjBya3U5SjhsS2VROGZqSDRiQ0R0Ql9yUmlPcm5ydVMzZDFHajJsWjNEX2oxTjdoWWx2ZGh4THg3UjJPRjFmdWVHTFRtRUNRMTdUYkFJX1pHcnFpZ2ZlZEc2eE5nMDRxVGVyWEdUd0Nsb281N0x2U2Z4Rk54TEFsWXJIU29pZW9wZXM?oc=5",
+   "publisher": "ETHRWorld",
+   "published": "Fri, 25 Dec 2026 18:25:34 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "No Official Data On AI Job Losses: Govt Cites 1.35 Lakh IT Hires, Private Trackers Flag Thousands of Cuts - Outlook India",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVExoc2I2MWJfQzJYLXp4X0wzaXk5WlBfSE5UMEluQTBubkQyd3FhWnNqNXllcXVETmQ2ZTBsODg1UDhYNm12eXVaNlVPSG5HTEVWS3FkclFyQVNJMjhzZl9ha3hkd0VEQ21rbl9QRGM5Y0ZDOWhzTmlkZlVUY1hnaEdfelFOWVU0Qml1T3lOdXBONmxmZVpfTEt4SjRZQ2h3MlBQcUJ4b0F3VjZlYllZRlBibE5JM2E2MWJ0REpKWGXSAc4BQVVfeXFMTlpXZGVIMXdyXzF1VTBzaGtjS3BVejhjaHRIQlRjcDcxS1d1TjVSVnFZbklJNzVhY3FaV29uZkZ1dDlOZlB4WHptdk45Xy1mUVZiX3I3aTNMYjFFM1d0RHJTeWhRZGUzOVlFMWhPc2lKQXZfelZxbWR1NXVGZWN0Ty1UTnhQWmdlSnoyaENuZU8weEFvc2xFcUZ6NXZNMUg1bnBQaDM1MmlXYWJpdDJjd3gzUEhIT1I2U2JwbHo0S1pzaXU5OGlXMEpEcjVYdGc?oc=5",
+   "publisher": "Outlook India",
+   "published": "Fri, 25 Dec 2026 12:22:21 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Talent Tracker: WPP names new CFO; big moves at NDTV, Nielsen, Lodestar UM and Cheil - BMI",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGNRemsxX2l5SDA4NnJHUzhrbzVyM2ktWnd3Z3piWk9vSG1fVnF2TmtQTngtOVFDSVl6WU5wTGdWWVZzd05CNEFxODBJTzZYWU1ZWDRHWThtcTdkemdhTFlZNHlLQUNIaFcyOUR2VHFwYjlqOV96QTUzOEJySW9JZmxWOGN3c1BZeUlKNHJxRWl0c2h4em1lNW13RUU2bzFjdjUxR3QzdDJPX3Vib0xXdndBcmFXWWdSX1NvbTRfODU4R0NBbFh1dnZrZXBJMVBtZ2U4RkJuQndvYU5wX1HSAd4BQVVfeXFMT2RjUXprMV9peUgwODZyR1M4a281cjNpLVp3d2d6YlpPb0htX1Zxdk5rUE54LTlRQ0lZellOcExnVllWc3dOQjRBcTgwSU82WFlNWVg0R1k4bXE3ZHpnYUxZWTR5S0FDSGhXMjlEdlRxcGI5ajlfekE1MzhCcklvSWZsVjhjd3NQWXlJSjRycUVpdHNoeHptZTVtd0VFNm8xY3Y1MUd0M3QyT191Ym9MV3Z3QXJhV1lnUl9Tb200Xzg1OEdDQWxYdXZ2a2VwSTFQbWdlOEZCbkJ3b2FOcF9R?oc=5",
+   "publisher": "BMI",
+   "published": "Sat, 26 Dec 2026 04:35:37 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "JB-Singapore RTS Link: Malaysia police to take stern enforcement on traffic obstruction around Bukit Chagar station - AsiaOne.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLU9LWjJaZUhFcHRuYzNBcjJSSldhWUVncVBkVWdoSFZpcW1YZm1DYWNPSVJhellrZl81aVdCNkRtVzVxY3pkbmk1WFdFZHVWVVNlbmstcVRkTDBldnVPa2I2X0lFLTBKUldPYjZmR2NfYnF2VWE1STI4RXJYU2I5Z2tBSnVPZERwRmc?oc=5",
+   "publisher": "AsiaOne.com",
+   "published": "Sat, 26 Dec 2026 01:30:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "HubSpot Academy's free certificates: 11 courses from 2 to 8 hours, and which fits your job hunt - TheRadar",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcFVCZlo1MEQ1SDE5V0ZmTDVxM2dOWE05bDgxUjFmTW5Sa0pOMTNFZVM5Z292czdoS1dtU3FobDVJVEVuckhjMkNtUUdUTDBPTnd2cmxwRGF0d3Jvd3pkdEpZTUd1TnhUcHF4cmxtMGpvTC1jUWJfZmFkS3IzRERxUWRLc0hEVnliUmxqMlVPQk5sUXo0Qm9yTVkta3BBVnUwbmRpVTcxZlVlVll3SVdicmdJVjZ5d2VqZmdHX053?oc=5",
+   "publisher": "TheRadar",
+   "published": "Sat, 26 Dec 2026 09:20:01 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "Apollo.io"
+   ],
+   "title": "Türkiye’s KAAN P1 Prototype Makes First Flight in Ankara - SSBCrack",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQ0NzMXVJbzliVU16VVBDMXV4aGlVeDNLZ1ZYTkR0cE5pOGhQQnJ0SE4tNUFwUlBJOXNZeTBZM1ZkeEthWTVLZGFmQng0aVNxWjNzRHYwNTRBcGhfQ1JTUlJaZU9iYmVpeV92N1R2X2Y2X3hoUVNDemFFWWFKYXc0Qk4xNUV5SU9vcWc?oc=5",
+   "publisher": "SSBCrack",
+   "published": "Fri, 25 Dec 2026 15:45:11 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "Apollo.io"
+   ],
+   "title": "Crypto Treasury Firms Face Shakeout as Token Prices Fall and Valuations Sink Below Holdings - SSBCrack",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMWF1RlNDMEZSTzgtRU9ENFJ6eUhHTUczNklZVDlMQVhXb3BOeUwwUW9zcDM0cVRsTHJWSUZjd0RCd19yNG1wYkFjMURPMkZFTEYtY1E3TFFnNzNOY04wTGFjTVhCanplQUM1MXFjM2FkWHotc2tENjNtQWd4RFk5WGktTHJQYnd2TG85N1RGU3lsU1V4TWZjT1pYNkkydWY4LXU2R3ZsTjdveF8xMW10OHJCS3p5WE5vc1E?oc=5",
+   "publisher": "SSBCrack",
+   "published": "Fri, 25 Dec 2026 16:02:36 GMT",
+   "heat": 1
+  }
+ ]
+}
