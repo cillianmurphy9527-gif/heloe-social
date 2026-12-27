@@ -1,0 +1,771 @@
+{
+ "date": "2026-12-27",
+ "collected_at": "2026-12-27T10:48:59.213773+00:00",
+ "counts": {
+  "hackernews": 54,
+  "google_news": 15
+ },
+ "hackernews": [
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "discussion_url": "https://news.ycombinator.com/item?id=51061881",
+   "points": 1683,
+   "comments": 1205,
+   "age_hours": 19.6,
+   "heat": 349.83
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "discussion_url": "https://news.ycombinator.com/item?id=51062875",
+   "points": 1049,
+   "comments": 405,
+   "age_hours": 18.5,
+   "heat": 165.95
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "discussion_url": "https://news.ycombinator.com/item?id=51061657",
+   "points": 400,
+   "comments": 407,
+   "age_hours": 20.0,
+   "heat": 102.56
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "discussion_url": "https://news.ycombinator.com/item?id=51063238",
+   "points": 313,
+   "comments": 300,
+   "age_hours": 18.1,
+   "heat": 82.74
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Lost our home in Georgia to eminent domain for a data center",
+   "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+   "discussion_url": "https://news.ycombinator.com/item?id=51060623",
+   "points": 323,
+   "comments": 347,
+   "age_hours": 21.7,
+   "heat": 80.77
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "discussion_url": "https://news.ycombinator.com/item?id=51063812",
+   "points": 191,
+   "comments": 272,
+   "age_hours": 17.4,
+   "heat": 68.51
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+   "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+   "discussion_url": "https://news.ycombinator.com/item?id=51070087",
+   "points": 103,
+   "comments": 123,
+   "age_hours": 7.0,
+   "heat": 60.08
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "C/C++: Faster Than Light Compiler",
+   "url": "https://rysana.com/ftlc",
+   "discussion_url": "https://news.ycombinator.com/item?id=51066178",
+   "points": 169,
+   "comments": 152,
+   "age_hours": 14.4,
+   "heat": 50.4
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "discussion_url": "https://news.ycombinator.com/item?id=51062008",
+   "points": 258,
+   "comments": 145,
+   "age_hours": 19.5,
+   "heat": 47.12
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "discussion_url": "https://news.ycombinator.com/item?id=51072023",
+   "points": 73,
+   "comments": 26,
+   "age_hours": 1.5,
+   "heat": 45.48
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "discussion_url": "https://news.ycombinator.com/item?id=51058031",
+   "points": 211,
+   "comments": 213,
+   "age_hours": 28.5,
+   "heat": 41.41
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Dav1d 1.6.0 Concorde",
+   "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51071146",
+   "points": 129,
+   "comments": 20,
+   "age_hours": 4.0,
+   "heat": 40.29
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51065904",
+   "points": 332,
+   "comments": 24,
+   "age_hours": 14.8,
+   "heat": 39.78
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Ask HN: Why are phone networks not compromised yet?",
+   "url": "https://news.ycombinator.com/item?id=51061126",
+   "discussion_url": "https://news.ycombinator.com/item?id=51061126",
+   "points": 178,
+   "comments": 153,
+   "age_hours": 20.7,
+   "heat": 39.76
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "London's facial recognition cameras blur the lines between security and privacy",
+   "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+   "discussion_url": "https://news.ycombinator.com/item?id=51059804",
+   "points": 163,
+   "comments": 182,
+   "age_hours": 23.6,
+   "heat": 39.32
+  },
+  {
+   "source": "hackernews",
+   "query": "SaaS",
+   "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+   "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51068653",
+   "points": 108,
+   "comments": 80,
+   "age_hours": 10.4,
+   "heat": 35.82
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "OSAI Defense",
+   "url": "https://osaidefense.org/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51070257",
+   "points": 139,
+   "comments": 28,
+   "age_hours": 6.5,
+   "heat": 35.06
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+   "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+   "discussion_url": "https://news.ycombinator.com/item?id=51063954",
+   "points": 199,
+   "comments": 84,
+   "age_hours": 17.2,
+   "heat": 34.48
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "UK Pirate Radio – Archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51066416",
+   "points": 192,
+   "comments": 53,
+   "age_hours": 14.1,
+   "heat": 32.3
+  },
+  {
+   "source": "hackernews",
+   "query": "sales",
+   "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+   "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+   "discussion_url": "https://news.ycombinator.com/item?id=51061295",
+   "points": 164,
+   "comments": 112,
+   "age_hours": 20.5,
+   "heat": 32.14
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "url": "https://roughlyhere.com/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51053815",
+   "points": 307,
+   "comments": 131,
+   "age_hours": 37.9,
+   "heat": 29.82
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+   "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+   "discussion_url": "https://news.ycombinator.com/item?id=51066798",
+   "points": 172,
+   "comments": 42,
+   "age_hours": 13.5,
+   "heat": 28.56
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "discussion_url": "https://news.ycombinator.com/item?id=51055663",
+   "points": 327,
+   "comments": 76,
+   "age_hours": 34.3,
+   "heat": 27.07
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51057952",
+   "points": 230,
+   "comments": 66,
+   "age_hours": 28.7,
+   "heat": 23.4
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Dither is a programming language for creative coding",
+   "url": "https://dither-lang.netlify.app/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51070142",
+   "points": 98,
+   "comments": 18,
+   "age_hours": 6.9,
+   "heat": 23.4
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "We are investigating a security incident affecting the Gem platform",
+   "url": "https://status.gem.com",
+   "discussion_url": "https://news.ycombinator.com/item?id=51061402",
+   "points": 111,
+   "comments": 78,
+   "age_hours": 20.3,
+   "heat": 22.24
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+   "url": "https://news.ycombinator.com/item?id=51060903",
+   "discussion_url": "https://news.ycombinator.com/item?id=51060903",
+   "points": 60,
+   "comments": 107,
+   "age_hours": 21.2,
+   "heat": 22.16
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+   "url": "https://news.ycombinator.com/item?id=51067587",
+   "discussion_url": "https://news.ycombinator.com/item?id=51067587",
+   "points": 45,
+   "comments": 64,
+   "age_hours": 12.3,
+   "heat": 20.61
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Global Blackboard service outage due to security incident",
+   "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+   "discussion_url": "https://news.ycombinator.com/item?id=51062716",
+   "points": 108,
+   "comments": 49,
+   "age_hours": 18.7,
+   "heat": 18.27
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Reflections on Gandhi (1949)",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51067022",
+   "points": 61,
+   "comments": 44,
+   "age_hours": 13.2,
+   "heat": 16.91
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Thin NbP wires outperform copper in computer chips",
+   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51055742",
+   "points": 133,
+   "comments": 75,
+   "age_hours": 34.2,
+   "heat": 16.04
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51070392",
+   "points": 74,
+   "comments": 6,
+   "age_hours": 6.2,
+   "heat": 15.97
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+   "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+   "discussion_url": "https://news.ycombinator.com/item?id=51069516",
+   "points": 63,
+   "comments": 15,
+   "age_hours": 8.3,
+   "heat": 14.35
+  },
+  {
+   "source": "hackernews",
+   "query": "B2B",
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+   "discussion_url": "https://news.ycombinator.com/item?id=51060978",
+   "points": 33,
+   "comments": 70,
+   "age_hours": 21.0,
+   "heat": 14.08
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "FTLC is a _fast_ C and C++ compiler",
+   "url": "https://github.com/rysana-os/ftlc",
+   "discussion_url": "https://news.ycombinator.com/item?id=51056627",
+   "points": 74,
+   "comments": 79,
+   "age_hours": 32.2,
+   "heat": 13.74
+  },
+  {
+   "source": "hackernews",
+   "query": "SaaS",
+   "title": "You Are Not Google",
+   "url": "https://thiesen.dev/posts/you-are-not-google/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51057654",
+   "points": 82,
+   "comments": 60,
+   "age_hours": 29.6,
+   "heat": 12.74
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Nvidia GPUs and foundation models are obsolete",
+   "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51069581",
+   "points": 23,
+   "comments": 23,
+   "age_hours": 8.2,
+   "heat": 10.76
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "How BART (Balanced Routing Tables) works",
+   "url": "https://gaissmai.github.io/bart/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51062572",
+   "points": 51,
+   "comments": 27,
+   "age_hours": 18.8,
+   "heat": 9.26
+  },
+  {
+   "source": "hackernews",
+   "query": "B2B",
+   "title": "Hater's Guide to the AI Bubble",
+   "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51069941",
+   "points": 23,
+   "comments": 8,
+   "age_hours": 7.4,
+   "heat": 6.52
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Moved from Vercel to Cloudflare, went from $1000 to $49",
+   "url": "https://twitter.com/johnrush/status/2136498056757473583",
+   "discussion_url": "https://news.ycombinator.com/item?id=51068262",
+   "points": 27,
+   "comments": 10,
+   "age_hours": 11.1,
+   "heat": 6.0
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+   "url": "https://mindstalk.net/vinge/vinge-sing.html",
+   "discussion_url": "https://news.ycombinator.com/item?id=51056536",
+   "points": 58,
+   "comments": 21,
+   "age_hours": 32.4,
+   "heat": 5.9
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "discussion_url": "https://news.ycombinator.com/item?id=51069851",
+   "points": 18,
+   "comments": 8,
+   "age_hours": 7.5,
+   "heat": 5.6
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Why doesn't the compiler do that?",
+   "url": "https://ianbarber.blog/2026/12/26/why-doesnt-the-compiler-do-that/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51063507",
+   "points": 26,
+   "comments": 17,
+   "age_hours": 17.8,
+   "heat": 5.5
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "A C++ compiler that is 40 times faster than GCC",
+   "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51065124",
+   "points": 26,
+   "comments": 12,
+   "age_hours": 15.8,
+   "heat": 5.0
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "SpaceX is training a 3.6T looped model on 220k GB300s",
+   "url": "https://twitter.com/elonmusk/status/2136508265571721228",
+   "discussion_url": "https://news.ycombinator.com/item?id=51056117",
+   "points": 39,
+   "comments": 17,
+   "age_hours": 33.4,
+   "heat": 4.21
+  },
+  {
+   "source": "hackernews",
+   "query": "startup",
+   "title": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51062685",
+   "discussion_url": "https://news.ycombinator.com/item?id=51062685",
+   "points": 19,
+   "comments": 13,
+   "age_hours": 18.7,
+   "heat": 3.99
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Seagate Destroyed My Limited Edition Cyberpunk SSD, Refuse Any Compensation",
+   "url": "https://www.reddit.com/r/pcmasterrace/comments/1ykzg1h/seagate_destroyed_my_limited_edition_cyberpunk/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51069365",
+   "points": 18,
+   "comments": 4,
+   "age_hours": 8.7,
+   "heat": 3.91
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "Sam Altman's $30M doomsday prep compound as he prepares for the end times",
+   "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51066272",
+   "points": 21,
+   "comments": 6,
+   "age_hours": 14.3,
+   "heat": 3.54
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Attack yourself using DeepSeek API",
+   "url": "https://news.ycombinator.com/item?id=51062079",
+   "discussion_url": "https://news.ycombinator.com/item?id=51062079",
+   "points": 28,
+   "comments": 6,
+   "age_hours": 19.4,
+   "heat": 3.45
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51035138",
+   "points": 63,
+   "comments": 20,
+   "age_hours": 73.7,
+   "heat": 3.23
+  },
+  {
+   "source": "hackernews",
+   "query": "founder",
+   "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
+   "url": "https://nycoverworld.volkopat.me",
+   "discussion_url": "https://news.ycombinator.com/item?id=51065080",
+   "points": 18,
+   "comments": 7,
+   "age_hours": 15.8,
+   "heat": 3.19
+  },
+  {
+   "source": "hackernews",
+   "query": "front_page",
+   "title": "Revisiting Windows NT circa April 1991",
+   "url": "https://www.pcjs.org/blog/2026/12/21/",
+   "discussion_url": "https://news.ycombinator.com/item?id=51033495",
+   "points": 65,
+   "comments": 13,
+   "age_hours": 77.7,
+   "heat": 2.74
+  },
+  {
+   "source": "hackernews",
+   "query": "CRM",
+   "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+   "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+   "discussion_url": "https://news.ycombinator.com/item?id=51058253",
+   "points": 41,
+   "comments": 0,
+   "age_hours": 27.8,
+   "heat": 2.71
+  },
+  {
+   "source": "hackernews",
+   "query": "sales",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+   "discussion_url": "https://news.ycombinator.com/item?id=51060980",
+   "points": 24,
+   "comments": 2,
+   "age_hours": 21.0,
+   "heat": 2.28
+  }
+ ],
+ "google_news": [
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "Mark Cuban Rejected an 18-Year-Old Jake Paul Who Vowed to Frame the Email and Mocked the ‘Shark Tank’ Star’s Own App as ‘Trying to Be Snapchat’ - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSTZlZ2xCMU8yYmhiLWdnYUd0Q3Z4ekR3RkJlZmVQdzJ3am0ybmdmRUVpSnhEaDBMeHlrbkljVU9wZ2FJZzJOSmFBd3ljNUVDWElOQTNEa1RtZnY0OGFCUUkzLWtiSEJSREoxdWlqTEpIZ2VxX3JRclF4bW01T3hyeDU3OVZNcWI4M3NwdnJFc0FKUHNYamc?oc=5",
+   "publisher": "Yahoo Finance",
+   "published": "Sun, 27 Dec 2026 04:30:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "The Cold Outreach LIE - The Good Men Project",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhWWZkVjlrbXN4YWlFTFV0UGxpNy1xeFBlU01JVnBtejItR2Fha21hWmlBT1g0VkstTTZVSUdXOHdmclR3dEtLaVBncHVUWTdBRUJZc2p4Nk5JZFhfaFJNNTV6UVhNVklnY0dVNW5LLTNlajI5?oc=5",
+   "publisher": "The Good Men Project",
+   "published": "Sat, 26 Dec 2026 12:11:10 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "cold email"
+   ],
+   "title": "What happened when a Southwest passenger emailed the CEO? - Attack of the Fanboy",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR05EaTdBQTN3c0pZZjc1cVBhYnJQbk1FR0k4M1ZTeVJIdFlPVHR1MG5naE8wU0tjMWJYa3lqRnk2SFZ1Mkp0V0NINGV6LXZUank5OTc5elpKRHJiTnlOSmtJbVVHQlBrdzlHYzQ3aEZRV2lZeE9QQnpoUWkzTG9BY1VLb3FydWpXTXczSEdTYWo5VGpUM0ZtSVRjTXFsTm1oRWJGYTdtaF9ReHpkaHdoTmZhV3dfOHVUczFuZ0wxcnNuZnZTYW11Q1dxU09QTUItOGdTejBuMV80emtpX1JSSlhPcXdpc215b1p4QjZHOWxoVEo3WDJ5cWVBSlRCaHUzTURZRTg0QUFUQWh3Umc?oc=5",
+   "publisher": "Attack of the Fanboy",
+   "published": "Sat, 26 Dec 2026 19:15:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "sales development"
+   ],
+   "title": "Grand Crowne Resorts - yespress.io",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NTVpfdDdIenRaNVZRcU1jLVZlOGZUUDRVSUxuZUdwSGdMLWV6b24zb3BDWS1JLVVlQ3o5cmh5R21hTWEwb291N0s5QzNfc25nSFE?oc=5",
+   "publisher": "yespress.io",
+   "published": "Sun, 27 Dec 2026 02:37:01 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "outbound sales"
+   ],
+   "title": "Kyrgyzstan’s trade with Cuba increases 66.4% in Jan–Sep 2026 - Trend News Agency",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04dHFKdGQ0eE9zRWhQaTc0cmR3SE1DQ3pSOGg5QUM2MkFsUVdRcmIzeGxaeFhlVjFkZVNROThJNmxNM2lraUFIMjlXU3VoX1JROHFMWk5JSFZpei1MVEQ0?oc=5",
+   "publisher": "Trend News Agency",
+   "published": "Sat, 26 Dec 2026 13:18:00 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "email deliverability"
+   ],
+   "title": "Inbox Placement Test: 9 Tools and How to Read the Result - Designmodo",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jU3lJVUw3a3JGUnJmM3paT0o5Ymc2bW15bmV4bUZrZ0xZQXJfSUV3SnBHSGJ4U0d0V1VIMUQ4UHExX09LOW1OUER5S3czS0VqczBLUW43cw?oc=5",
+   "publisher": "Designmodo",
+   "published": "Sat, 26 Dec 2026 21:49:24 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "India's $315 billion IT industry faces AI-led disruption in 2027 as growth slows, visa curbs raise costs - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONFpGaTVZLXMzUDJzZ2JqTEtIaHRndmp2bUllX2dfNV8zcGNBenRuQnlaX1NlTHh0X01ZeWM4VkstSEhkallFQldxU1JpdTNZQ2NTck5hSmN2YWxtNENka1ZWdHdjNzcxMzY2OHdGdU5iVVNNWTlDbFRtcVQyTUNGT1VIcUcwaG96Rk1RRVVXZDFkRXhidno2WjNaWlJKeDE0Nl9UczR2aWpTam0yYlcxZjhfWEdYYmJ0OWpoQU1OZ25QMFNqYXRXZmJzbGt4YXo2NW1OcmdXNHMzM3ZjcUJlY29GOFNXc21UakphRGVBeTc5UXFkcVZzUTVPMzNzYjIzcXdzXzk4aXFjZXFlamlaQkZ30gGXAkFVX3lxTE0tbmxqOTA0eDhRZHdpaDZLRFBuZ3lEOFVCcUVXZ0lfV0tDSjRPdVh2bGtWOUpmc2FmT3VTbllZUXlYV2t1U3FQWkJXNTNUbUI4aWNObWVVdVdJSFBRaVpGMlNtdjlOMXJocHBmdDIzcGhtNEdtQ2tWTkhMYXFjYlJwVHhnSUdkakExRUZoak9pT25QMFJTUWNBek8weE1pNlp1OWJpc1puTmNkWl9lbEpka3lwYjJPd1dZMFRDLWxrM2QzQkh5cWlIdmg0ZmlXMWhOUmIzY3NUV2Y2X2E3V3dTQ1NmSUo4ZTAxbkJZeVNvSS1sNE1hT2dMcWNXX0hEY0FZMjdLMXluRFFCRm41SFZtOEd4LW9sNA?oc=5",
+   "publisher": "The Economic Times",
+   "published": "Sun, 27 Dec 2026 08:50:11 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Pune Tech Hiring Surge: How Data Science & Data Analyst Courses Are Shaping IT Careers in 2026 - Pune City Live",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMFJOWkNNcVN6R2JNWlVzU0JmM3BHekNjdHlJYjRDc3huMDIwT3hlNWVvSmk1TFRFanZicmhiWmZIaUd2ZU00UzNVQVpQcW9EMDZZTlQ2ZEg3YjJLQ3pvclZrbWFnWTJ3SzA5UXFkaWFyOThSTVY0cXQ3MVZxMzN2bWVkMEZyR0NUWURNNHUtTWMtOFM5OV8tU3lVUlRHWVZvRThMOVh3NHFLMUZLSWl2emYzNHBad3RpdURENkVzU0xJZ0ZjLTkyQg?oc=5",
+   "publisher": "Pune City Live",
+   "published": "Sun, 27 Dec 2026 09:45:13 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "2027 Best Wedding Dates in Pune: Planning a Wedding Next Year? Check Full Month-Wise Shubh Vivah Muhurat List & Venue Booking Tips - Pune City Live",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYWtLYl83YWFZNHhxTmtZamlPaFhrMWpBMkFmT2NyMWhldllQSUxLR1FVQWFXV2FickFPUGViTXNLN0haU2tfZ2VQVEgtUlZfSzQ1MlpUcEFIeXVTOXppUElpX2lTeVhya3B1dHFWVVFhY1RDdnNNU253NVlCOVY0ZGhMNHZ6dnFlVmlDcFJ4U3lWRE80Qm1r?oc=5",
+   "publisher": "Pune City Live",
+   "published": "Sun, 27 Dec 2026 09:55:15 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Pune Job Market 2027: Why Kharadi and Hinjewadi Are Becoming India’s Top Destinations for High-Paying Tech & EV Roles - Pune City Live",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU21RY1lEajl0enZtd3lMWlVuRHM1UmNoMVMxc2NicmoxeTVmbDlvdmhENDRoSDRNZ0FHbjF0VFVZcGJWVHRsWmNDaER3b2ZvY0piZzlTWFN3UV9iM1RLZlh6VXdneFZhTjktbDEwNk9peHUwWXdjTzN5LUQ3YUZjMEpFb1VjVFFGUk5ieDlGaXZWU2xKR2wtUjdB?oc=5",
+   "publisher": "Pune City Live",
+   "published": "Sun, 27 Dec 2026 09:50:14 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "tech hiring"
+   ],
+   "title": "Pune Traffic Update Jan 1: Nagar Road, Wagholi and Chakan-Shikrapur Routes Closed for Koregaon Bhima Vijay Stambh; Check Diversions - Pune City Live",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWHAzczA3V0dRTWtFcVZpbndmNVZTczBYNjdJczBMMzhkeUZDR3lrY0NpS2ZQalBFYTFLVVU2eGpHQ2U0YkxVN3dUei1LdVpOWGpZSTRPVmFVeWV1R0tEWGlpOVI4OXByTUxLTDlMLWtpYWF5dEdTT2tGYURRNHlyekwwdjRaX0U4aXMtWF9uT1Z6cmdZcVNONHNIbW9zUQ?oc=5",
+   "publisher": "Pune City Live",
+   "published": "Sun, 27 Dec 2026 09:49:58 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Gaurav Jain Appointed as Chief Revenue Officer at Inshorts Group - https://hrtoday.in/",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2FKSVdaLWh2ZGpfWmM3S2xNQnl1NGVQWG9PT25ldFRwMmRjSlp4eGhFMm9UdkJJZGZkT2s1VFNhWTFDb3BTTVJZSFNFYWY0Q3Jfa1pDMVZ5SldYVTRteGVxTkp3eXd4Y05uNjdjZFh4Z1lhdnA3dFUzcDMzYjB1WWE2Rk01RHoweXItLQ?oc=5",
+   "publisher": "https://hrtoday.in/",
+   "published": "Sun, 27 Dec 2026 08:06:16 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "revenue operations"
+   ],
+   "title": "Spice Lounge Food Works Signs Letter Of Intent To Acquire Aviexa Solutions - Pulse 2.0",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTUlrdUpHdXF6cmhtRExuREVPd013cWNuRWc5NExVS1I1N0RZN0tFSDVHRlB2Q0dIX2dzcmFkYm9SeEcxbEpkWS04RGNmYVk2aTR5SEtaeE05RWtZOFY5blJUTHhuajNwcjlNRnVwRmxHaFRadGdTRmFXdDFYRHAxXzlKRm9aLUpYU2tjRzJaTExXbDhJNjdTdXlB?oc=5",
+   "publisher": "Pulse 2.0",
+   "published": "Sat, 26 Dec 2026 13:05:57 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "intent data"
+   ],
+   "title": "5 best lead capture tools for websites, ads and events - ContentGrip",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51eEpsYU9DX1EzVW5FZDhGQUpLVHlOemZqZWgtcVlnZDdZQjBLek54dnlFS3lTREgxLVNRNVFTS0IwQUFvU0tveWpiclFmVmt5VXl3OThvVnlJbHNCaDZ4ZHNBS2FjQQ?oc=5",
+   "publisher": "ContentGrip",
+   "published": "Sun, 27 Dec 2026 08:13:26 GMT",
+   "heat": 1
+  },
+  {
+   "source": "google_news",
+   "queries": [
+    "HubSpot AI"
+   ],
+   "title": "Should Slower Growth Outlook Require Action From HubSpot (HUBS) Investors? - Simply Wall St",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOW1yWlo2RGtrMUozU3FZMFp4enJPYWV2M2ZEaDRGNFU1aVVVVkVSc3FEejlwTXdoTGZCU1A0US1YV1hpMm1nXzJsTm8xR1lUcUpoc0pfYXFWd1VCcm1qNG1kRnJGZkl3Q0VPU2xSSWdtMll3NFIwSzRVelU5amhkckI2VzM1QV9aYTNtUGo2d2FsQTdjZDZoVUVEekF3SXdSZGlKWTl6X01kSUxmRkdIYU16UUV2cVB4LXBDWkNGRTdQUdIBxwFBVV95cUxNV2ZEcUFXaFJfSm5fWFU4aUNiVDc1eGFiYmVIWkhFdlZObDM1NmhuUzdudGp0elhJNWVMMDQ2dWhBTlVadTNSOF85MjRvTlo3RlF6VmV1YU44V1pkdVM5ZDJUR19LWkZ3RTFiczlvSkM0WmdiUUtUZnJNclBZM1ZfY1Q3eTkxVk04V3ZUT29FNEhBWGQ1VkFWLVZ2clZwOV8tc0lhSUVBVlZyV3BwdVBnRlNzcXhKMXY5b2RnQTlONFlGdU96QXZv?oc=5",
+   "publisher": "Simply Wall St",
+   "published": "Sat, 26 Dec 2026 18:08:40 GMT",
+   "heat": 1
+  }
+ ]
+}
